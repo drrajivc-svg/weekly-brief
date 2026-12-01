@@ -1,21 +1,21 @@
 {
   "edition": "Weekly Intelligence Brief",
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "articles": [
     {
       "id": "4c45e47296594ffb",
       "category": "Hospital Medicine",
-      "tag": "SEPTIC SHOCK; ENDOTHELIOPATHY; NITRIC OXIDE BIOMARKERS; ILOPROST",
+      "tag": "SEPSIS ENDOTHELIAL DYSFUNCTION NITRIC OXIDE BIOMARKERS",
       "readTime": 3,
       "title": "Effects of Iloprost on Nitric Oxide Biomarkers in Patients With Septic Shock and Severe Endotheliopathy.",
-      "dek": "A randomized sub-study found that iloprost infusion did not significantly alter plasma nitric oxide biomarkers in critically ill patients with septic shock and severe endotheliopathy.",
+      "dek": "Iloprost infusion did not significantly alter plasma nitric oxide biomarkers in ICU patients with septic shock and severe endothelial dysfunction.",
       "summary": [
-        "This was a preplanned sub-study of the COMBAT-SHINE randomized controlled trial involving 274 adult ICU patients with septic shock and severe endotheliopathy (defined by soluble thrombomodulin >10 ng/mL). Participants received either a 72-hour intravenous infusion of iloprost (1 ng/kg/min) or placebo. Plasma concentrations of four nitric oxide-related biomarkers—ADMA, SDMA, arginine, and homoarginine—were measured at baseline, 24, 48, and 72 hours.",
-        "In exploratory analyses, iloprost treatment compared with placebo did not produce statistically significant changes in ADMA (−4%, 95% CI: −13% to 6%), SDMA (−2%, 95% CI: −14% to 10%), arginine (9%, 95% CI: −6% to 27%), or homoarginine (17%, 95% CI: −3% to 42%). No significant differences between groups were observed in biomarker trajectories across any time interval (0–24 h, 24–48 h, or 48–72 h), and findings remained consistent in predefined subgroup analyses.",
-        "The investigators concluded that iloprost at the tested dose did not measurably affect the studied nitric oxide biomarkers in this septic cohort. These results are presented as exploratory and do not establish whether iloprost affects clinically relevant outcomes in septic shock or whether different dosing or patient populations might show different biomarker responses."
+        "This preplanned sub-study enrolled 274 adult ICU patients from the COMBAT-SHINE randomized trial who had septic shock and severe endotheliopathy (soluble thrombomodulin >10 ng/mL). Participants received either 72 hours of iloprost infusion (1 ng/kg/min) or placebo, with plasma measurements of nitric oxide biomarkers—ADMA, SDMA, arginine, and homoarginine—taken at 0, 24, 48, and 72 hours.",
+        "Iloprost treatment did not produce statistically significant changes in ADMA (−4%, 95% CI: −13% to 6%; p=0.4), SDMA (−2%, 95% CI: −14% to 10%; p=0.7), arginine (9%, 95% CI: −6% to 27%; p=0.2), or homoarginine (17%, 95% CI: −3% to 42%; p=0.10) compared to placebo. Time-based changes in biomarkers over 24-hour intervals showed no differences between groups (all p>0.3), and findings remained consistent across predefined subgroup analyses.",
+        "The authors concluded that the tested dose of iloprost did not affect the measured nitric oxide biomarkers in this septic shock cohort. All results were designated exploratory. The study does not address whether other doses, different biomarkers, or clinical outcomes were affected by iloprost treatment."
       ],
-      "why": "Septic shock involves endothelial dysfunction linked to dysregulation of prostacyclin and nitric oxide pathways. This work provides biomarker-level evidence that iloprost did not modulate the specific NO pathway metrics examined, which may inform mechanistic understanding of iloprost's effects (or lack thereof) in severe sepsis. The findings could guide future investigation into whether alternative approaches or biomarkers better capture iloprost's physiologic activity in this population, or whether the agent's clinical utility lies outside NO pathway modulation.",
-      "evidence": "Randomized, blinded sub-study of a larger trial (COMBAT-SHINE); sample size n=274 (5 participants from the full trial withdrew consent, though the exact final sub-study n is not explicitly restated). Measurements at four timepoints over 72 hours. Major limitations include: results explicitly designated as exploratory rather than confirmatory; no power calculation for the sub-study reported; long-term clinical outcomes and mortality are not addressed in this abstract; causality regarding iloprost's effects on endothelial dysfunction cannot be inferred from biomarker data alone; and uncertainty remains whether measured biomarkers capture all relevant NO pathway activity.",
+      "why": "Septic shock involves endothelial dysfunction where the nitric oxide and prostacyclin pathways may play pathophysiologic roles. This trial examined whether enhancing one pathway (prostacyclin via iloprost) would favorably modulate markers of the other pathway (nitric oxide metabolism). The null findings suggest either that iloprost does not substantially influence these specific NO biomarkers at this dose, or that endothelial dysfunction in sepsis is not primarily driven by this interaction. Results may inform discussion of mechanistic assumptions underlying iloprost's potential benefits in sepsis, though the broader COMBAT-SHINE trial outcomes would better clarify clinical relevance.",
+      "evidence": "Randomized, blinded sub-study design. Sample: 274 participants (5 withdrew consent from parent trial). Biomarker measurements used linear mixed models for analysis. Major limitations: exploratory sub-study analyses without prespecified primary outcomes; no information on baseline biomarker values, demographic details, or severity scores; no adjustment for multiple comparisons disclosed; whether the broader COMBAT-SHINE trial showed clinical benefit or harm from iloprost is not stated in this abstract; unmeasured confounders in ICU setting; generalizability limited to patients meeting strict endotheliopathy criteria.",
       "source": "https://pubmed.ncbi.nlm.nih.gov/43068852/",
       "date": "Recently indexed in PubMed",
       "featured": true,
@@ -26,17 +26,17 @@
     {
       "id": "598fd090eb1bd91d",
       "category": "Hospital Medicine",
-      "tag": "ICU MICROBIOME INFECTIONS",
+      "tag": "ICU INFECTION PREVENTION",
       "readTime": 3,
       "title": "Gut microbiome-based interventions to prevent ICU-acquired infections: A systematic review and meta-analysis.",
-      "dek": "A systematic review and meta-analysis found that selective digestive decontamination and biotic supplementation showed similarly modest protective associations with infection prevention in ICU patients, but neither significantly reduced mortality.",
+      "dek": "A systematic review and meta-analysis comparing two opposite approaches to preventing ICU infections through gut microbiome modification—antibiotic-based selective digestive decontamination versus beneficial microbe supplementation—found neither reduced mortality, though both showed modest protective associations with infection rates.",
       "summary": [
-        "This systematic review and meta-analysis compared two opposing gut microbiome-based strategies for preventing ICU-acquired infections: selective digestive decontamination (SDD), which uses antibiotics to eliminate potential pathogens, and biotic supplementation (prebiotics, probiotics, or synbiotics), which aims to enrich beneficial microbes. The authors searched PubMed for randomized controlled trials published between 2000 and 2025 involving adult ICU patients who received either intervention or standard care/placebo, with outcomes including mortality and infection-related events.",
-        "Nine SDD trials (19,907 subjects) and 29 biotic supplementation trials (5,483 subjects) were included. Neither SDD nor biotics significantly reduced overall mortality compared to standard care or placebo (SDD: RR = 0.96; biotics: RR = 0.93). Both interventions showed similarly promising but modest protective associations with infections: SDD was associated with modestly lower risk for all-cause ICU-acquired infections (RR = 0.76) compared to biotics (RR = 0.82), and both showed protective associations with pneumonia specifically (SDD: RR = 0.50; prebiotics and synbiotics: RR = 0.70).",
-        "The authors conclude that while neither intervention provided mortality benefit, both demonstrated similarly promising protective associations with infection prevention, particularly pneumonia. Substantial heterogeneity exists among biotic trials, limiting confidence in comparative conclusions."
+        "This systematic review and meta-analysis compared selective digestive decontamination (SDD), which uses antibiotics to eliminate potential pathogens from the gut, against biotic interventions (prebiotics, probiotics, synbiotics) that aim to enrich beneficial microbes. The analysis included 9 randomized controlled trials of SDD (19,907 subjects) and 29 trials of biotic supplementation (5,483 subjects), all enrolling adult ICU patients and comparing interventions against standard care or placebo.",
+        "Neither SDD nor biotic supplementation significantly reduced overall mortality compared to standard care. SDD showed a modestly lower observed risk for ICU-acquired infections (RR = 0.76) compared to biotics (RR = 0.82), and both showed protective associations with pneumonia specifically, with SDD demonstrating RR = 0.50 and prebiotics/synbiotics showing RR = 0.70.",
+        "The authors conclude that while mortality benefit remains unproven for both approaches, infection prevention—particularly pneumonia prevention—represents a potentially promising area where both interventions showed similarly encouraging signal, despite substantial heterogeneity among the biotic intervention studies."
       ],
-      "why": "This synthesis is relevant to ICU care discussions because it characterizes two fundamentally different microbiome-based approaches within a single evidence framework. The findings suggest that infection prevention—rather than mortality reduction—may be a realistic expectation from these interventions. The comparable effect sizes despite opposite mechanisms may inform clinical discussions about preference between antibiotic-based decontamination and microbial supplementation strategies, though the lack of head-to-head trials and high heterogeneity limit definitive recommendations.",
-      "evidence": "Design: Systematic review and meta-analysis of randomized controlled trials. Sample sizes: 19,907 subjects in SDD trials; 5,483 subjects in biotic trials. Major limitations and uncertainties: (1) No randomized trials directly comparing SDD and biotics; (2) High heterogeneity reported, especially among biotic intervention studies, which limits confidence in pooled estimates; (3) Abstract does not specify methodological quality assessment criteria, risk of bias evaluation, or publication bias assessment; (4) Confidence intervals for infection outcomes overlap substantially between interventions, suggesting no statistically significant difference; (5) The 95% confidence interval for overall mortality in biotics narrowly excludes 1.0, introducing uncertainty about true effect direction.",
+      "why": "These findings may inform discussions about infection prevention strategies in ICU settings, where acquired infections contribute to morbidity. The lack of mortality benefit for either approach suggests that infection reduction alone may not translate to survival benefit in this population. The comparable infection-protective associations between opposite microbiome strategies (antibiotic elimination vs. probiotic enrichment) could prompt clinicians and researchers to consider individual patient factors, local resistance patterns, and feasibility when weighing these competing approaches, though neither represents a clear clinical advantage for survival.",
+      "evidence": "Randomized controlled trial meta-analysis. Sample sizes: 19,907 for SDD trials, 5,483 for biotic trials. Major limitations include substantial heterogeneity among biotic intervention studies (acknowledged by authors), inability to perform direct head-to-head comparison (no RCTs directly comparing SDD vs. biotics), and absence of information regarding trial registration, publication dates beyond the 2000–2025 window searched, and potential publication bias. Confidence intervals for primary mortality outcomes include the null, indicating no statistically significant mortality difference.",
       "source": "https://pubmed.ncbi.nlm.nih.gov/43059105/",
       "date": "Recently indexed in PubMed",
       "featured": false,
@@ -45,422 +45,429 @@
       "doi": "10.1080/19490976.2026.2765035"
     },
     {
-      "id": "78efb5ca28811c66",
+      "id": "d808e5d55da11b3b",
       "category": "Hospital Medicine",
-      "tag": "COMMUNITY-ACQUIRED PNEUMONIA, CYSTEAMINE, RANDOMIZED TRIAL",
+      "tag": "VACCINE TRIAL ENROLLMENT",
       "readTime": 3,
-      "title": "Effect of Cysteamine on 90-Day Mortality in Patients With Severe Community-Acquired Pneumonia: The REMAP-CAP (Randomized Embedded Multifactorial Adaptive Platform for Community-Acquired Pneumonia) Randomized Clinical Trial.",
-      "dek": "A small randomized trial found no definitive evidence that intravenous cysteamine reduces 90-day mortality in critically ill patients with community-acquired pneumonia, though observed mortality was numerically lower with treatment.",
+      "title": "Motivations and barriers to participate in a preventive vaccine trial: a systematic review of the last 10 years.",
+      "dek": "A systematic review identifies altruism, financial incentives, and health benefits as motivations for vaccine trial participation, while distrust, misinformation, and logistical constraints emerge as key barriers, with COVID-19 notably reshaping recruitment dynamics.",
       "summary": [
-        "REMAP-CAP is an international adaptive platform trial evaluating multiple interventions in community-acquired pneumonia. Adults requiring respiratory or cardiovascular organ support were randomized to intravenous cysteamine (5 mg/kg every 8 hours for up to 10 days) or control. The trial was stopped early for operational futility before reaching predefined statistical thresholds.",
-        "Among 36 enrolled patients (19 cysteamine, 17 control), 90-day all-cause mortality was 26% in the cysteamine group versus 35% in the control group (odds ratio 0.64, 95% credible interval 0.18–2.19). One serious adverse event was reported and deemed unrelated to cysteamine. The posterior probability of benefit was 76%.",
-        "The authors conclude that these preliminary findings suggest possible benefit but acknowledge that the small sample size prevents definitive conclusions about cysteamine efficacy. They recommend further studies in severe pneumonia. The wide credible interval and early stopping reflect substantial uncertainty about the treatment effect."
+        "This systematic review examined peer-reviewed literature from January 2016 through January 2026 to identify motivations and barriers to participation in preventive vaccine trials (PVT). The analysis included 50 studies: 1 systematic literature review, 1 narrative synthesis, 2 qualitative evidence syntheses, and 46 original articles (31 quantitative, 12 qualitative, 3 mixed methods). The 10-year timeframe was deliberately chosen to capture changes in recruitment dynamics associated with the COVID-19 pandemic.",
+        "Across included studies, altruism emerged as the fundamental driver for trial participation. Direct motivators also included financial incentives and direct health benefits such as personal protection and access to free medical care. Major barriers to participation were distrust toward authorities, exposure to misinformation, safety concerns, and logistical or time constraints. Contextual factors demonstrated bidirectional effects on participation willingness. COVID-19 vaccine trials introduced emerging and amplifying motivations not previously observed.",
+        "The authors conclude that while determinants of trial participation show broad consistency with historical patterns, the COVID-19 crisis has substantially reshaped recruitment dynamics. They emphasize that adapting recruitment strategies to address evolving barriers and leverage newly identified motivations is essential for ensuring effective and timely enrollment in preventive vaccine trials."
       ],
-      "why": "Cysteamine has theoretical antimicrobial, anti-inflammatory, and antibiotic-potentiating properties that could address multiple pathways in severe pneumonia. Early signals of mortality reduction, even if uncertain, may warrant consideration for future research design. However, the preliminary nature of these data means clinical decisions should not be based on this trial alone.",
-      "evidence": "Randomized controlled trial design using Bayesian logistic regression. Sample size was 36 patients total. Major limitations include small enrollment, early stopping for operational (not statistical) futility, wide credible interval crossing the null effect, and inability to determine whether observed numerical differences reflect true treatment effects or chance variation. No information is provided about trial registration, baseline characteristics, or mechanisms of the serious adverse event. The small sample precludes robust efficacy assessment.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43069460/",
+      "why": "Understanding what drives or discourages participation in vaccine trials directly impacts recruitment timelines and trial success. These findings are relevant for clinical trialists, public health officials, and vaccine developers designing recruitment protocols and communication strategies. The specific observation that COVID-19 altered recruitment dynamics may inform how trial designs and messaging are adapted for future pandemic preparedness or other emerging vaccine development efforts. Recognition of distrust and misinformation as barriers also highlights the importance of transparent communication and community engagement in trial recruitment.",
+      "evidence": "Systematic review (non-experimental design) synthesizing heterogeneous literature including quantitative, qualitative, and mixed-methods studies. No aggregate sample size is reported for the combined studies. Major limitations include the methodological heterogeneity of included studies, lack of specific quantitative effect sizes or odds ratios in the abstract, and inability to determine from this abstract alone the quality assessment criteria applied. The abstract does not specify trial registration status. Geographic distribution and representativeness of included studies are not detailed. Certainty of evidence across domains (motivations vs. barriers vs. contextual effects) is not graded.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43107906/",
       "date": "Recently indexed in PubMed",
       "featured": false,
-      "journal": "Critical care explorations",
-      "pmid": "43069460",
-      "doi": "10.1097/CCE.0000000000001517"
+      "journal": "Expert review of vaccines",
+      "pmid": "43107906",
+      "doi": "10.1080/14760584.2026.2767337"
     },
     {
-      "id": "b8653f64574b3de0",
+      "id": "7d8f72c71ea8bf7f",
       "category": "Hospital Medicine",
-      "tag": "PNEUMOCOCCAL VACCINATION IMMUNOLOGY",
+      "tag": "OCCUPATIONAL MENTAL HEALTH / TELEHEALTH INTERVENTION",
       "readTime": 3,
-      "title": "Cross-protective immune responses to pneumococcal serotype 6A following vaccination with 6B-containing pneumococcal conjugate vaccines: A systematic review and meta-analysis.",
-      "dek": "A systematic review and meta-analysis found that pneumococcal conjugate vaccines containing serotype 6B elicit measurable cross-reactive immune responses against the related serotype 6A, with stronger responses observed after booster vaccination.",
+      "title": "Tele-Yoga and Psychosocial Education for Stress and Work-Life Balance in Remote IT Professionals During the COVID-19 Pandemic: A Randomized Controlled Trial.",
+      "dek": "A randomized controlled trial found that combined tele-yoga and psychosocial education reduced perceived stress and improved work engagement more than psychosocial education alone in remote IT professionals during COVID-19.",
       "summary": [
-        "This systematic review and meta-analysis examined immune responses to serotype 6A following vaccination with 6B-containing pneumococcal conjugate vaccines, relevant to India's pneumococcal disease burden from serogroup 6. The authors searched multiple databases for studies reporting serotype 6A-specific IgG concentrations, proportions achieving protective antibody thresholds (≥0.35 µg/mL), and functional opsonophagocytic activity titers. Forty-three studies met inclusion criteria; eight contributed quantitative data for pooled analysis.",
-        "Vaccination with 6B-containing vaccines produced measurable cross-reactive IgG and functional immune responses against serotype 6A. Schedules including a booster dose (3 + 1) showed numerically higher responses than those without a booster (3 + 0): pooled IgG geometric mean concentrations of 1.63 versus 0.59 µg/mL, proportions achieving IgG ≥0.35 µg/mL of 92.78% versus 65.38%, and opsonophagocytic activity geometric mean titers of 984.6 versus 169.2, respectively.",
-        "These findings suggest that 6B-mediated cross-protective responses occur against serotype 6A, particularly following booster dosing in vaccinated children. However, interpretation requires consideration of the small number of studies contributing quantitative data and the range of methodologies employed across included studies."
+        "This randomized controlled trial enrolled 150 IT professionals working remotely during the COVID-19 pandemic, assigning 75 each to receive either integrated tele-yoga plus psychosocial education (Y-PSE) or psychosocial education alone (PSE) over a 12-week period. The study measured perceived stress as the primary outcome and assessed work engagement, work-life balance, well-being, coping, and sleep quality as secondary outcomes.",
+        "Y-PSE participants showed statistically significant reductions in perceived stress compared with PSE alone (adjusted mean difference −0.73; 95% CI −1.37 to −0.09; p = 0.026). The combined intervention also increased work engagement (AMD 0.55; p = 0.001) and reduced work interference with personal life (AMD −0.42; p < 0.001). Well-being and coping improved significantly in the Y-PSE group, while sleep quality showed no significant difference between groups (p = 0.28).",
+        "Mediation analyses suggested that improvements in work engagement and reduced work interference with personal life accounted for most of the stress reduction. The intervention demonstrated high compliance and feasibility with a digital delivery model. Per-protocol sensitivity analysis restricted to participants with ≥75% attendance yielded directionally consistent results with larger effect estimates, though this analysis is more susceptible to bias from selective dropout."
       ],
-      "why": "Cross-protective immunity between related pneumococcal serotypes could inform vaccine strategy discussion and serotype coverage assessment in populations with high pneumococcal disease burden. Understanding the magnitude and durability of cross-reactive responses may help contextualize observed clinical effectiveness of current vaccine schedules and guide future vaccine recommendations, particularly regarding booster timing.",
-      "evidence": "Systematic review and meta-analysis of observational and interventional studies. Total sample size not reported in the abstract. Only 8 of 43 included studies contributed quantitative data for meta-analysis, suggesting substantial heterogeneity and limited pooled data. Study designs, age groups, vaccine types, and measurement methodologies across included studies are not detailed in the abstract. The abstract does not report confidence intervals, statistical significance testing, or heterogeneity measures. Registered in PROSPERO (CRD420251134118).",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43059099/",
+      "why": "This study addresses occupational mental health in a population that expanded substantially during the pandemic. The findings may inform discussions about digital mental health interventions for remote workers, particularly regarding whether adding yoga to educational approaches yields meaningful benefits. The study's focus on work-specific outcomes (engagement, work-life balance) and potential mechanisms (mediation pathways) provides context for understanding how such interventions might function. However, applicability to other professions, long-term durability, and economic feasibility remain unclear from the abstract.",
+      "evidence": "Randomized controlled trial design with 150 participants (75 per group). Primary outcome was perceived stress measured by PSS-4; secondary outcomes used standardized instruments including WHO-5 for well-being and PSQI for sleep quality. Intention-to-treat analysis was performed alongside per-protocol sensitivity analysis. Major limitations not explicitly stated in the abstract include: unclear generalizability beyond IT professionals, lack of information on baseline characteristics or potential confounders, no long-term follow-up duration specified beyond 12 weeks, absence of data on adverse effects or dropout rates, and no information on control intervention intensity or attention effects. Trial registration status and funding source are not reported in the abstract.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43104631/",
       "date": "Recently indexed in PubMed",
       "featured": false,
-      "journal": "Human vaccines & immunotherapeutics",
-      "pmid": "43059099",
-      "doi": "10.1080/21645515.2026.2762621"
+      "journal": "Stress and health : journal of the International Society for the Investigation of Stress",
+      "pmid": "43104631",
+      "doi": "10.1002/smi.70245"
     },
     {
-      "id": "c8e2f3005e764e3b",
+      "id": "99e963d5061e97f4",
       "category": "Hospital Medicine",
-      "tag": "COVID-19 TREATMENT",
+      "tag": "CARDIAC IMAGING / DEVICE THERAPY PREDICTION",
       "readTime": 3,
-      "title": "Nebulized interferon-β1a (SNG001) in COVID-19 patients: A systematic review and meta-analysis of randomized controlled trials.",
-      "dek": "A meta-analysis of four randomized controlled trials found that nebulized interferon-β1a reduced COVID-19 hospitalizations and serious adverse events, though it did not affect mortality or recovery rates.",
+      "title": "Role of Cardiac Magnetic Resonance in Predicting Response to Cardiac Resynchronization Therapy: A Systematic Review and Meta-Analysis.",
+      "dek": "Cardiac magnetic resonance imaging markers of scar burden and late gadolinium enhancement before implantation are associated with response to cardiac resynchronization therapy.",
       "summary": [
-        "This systematic review and meta-analysis pooled data from four randomized controlled trials comparing nebulized interferon-β1a (SNG001) with placebo or standard care in COVID-19 patients, enrolling 1,055 participants total. The review searched PubMed, Embase, Cochrane Library, and clinicaltrials.gov through November 2025 without language restrictions.",
-        "SNG001 was associated with significantly fewer hospitalizations (risk ratio 0.16, 95% CI 0.03–0.88, from two trials) and fewer serious adverse events (RR 0.65, 95% CI 0.47–0.90). No statistically significant differences were observed in all-cause mortality (RR 0.72), non-recovery at day 28 (RR 0.87), or adverse events overall (RR 0.97).",
-        "The authors concluded that nebulized SNG001 was safe and potentially beneficial for outpatient COVID-19 treatment, particularly regarding hospital admission reduction. However, they emphasized the need for larger trials, especially in vaccinated and previously infected populations, before firm clinical recommendations can be made."
+        "This systematic review and meta-analysis synthesized evidence from 13 cohort studies involving 543 CRT responders and 347 non-responders who underwent pre-implantation cardiac magnetic resonance (CMR) imaging. The analysis examined whether CMR findings could distinguish patients likely to benefit from CRT, a standard treatment for heart failure with electrical dyssynchrony.",
+        "Responders had markedly lower scar burden than non-responders, with a pooled mean difference of 12.86% less scar tissue. Patients responding to CRT were also significantly less likely to show late gadolinium enhancement (LGE), with no heterogeneity observed in this finding. Secondary volumetric and functional parameters—baseline left ventricular end-systolic volume, left ventricular end-diastolic volume, and ejection fraction—were similar between responders and non-responders.",
+        "The findings suggest that pre-implant CMR assessment, particularly scar burden and LGE detection, may help identify patients more likely to benefit from CRT. However, the authors acknowledge heterogeneity across included studies, indicating that application of these findings may vary depending on study methodology and clinical context."
       ],
-      "why": "This finding may inform discussions about early outpatient COVID-19 interventions, particularly in clinical settings managing high-risk patients at risk of hospitalization. The apparent reduction in serious adverse events and hospitalizations—without harm signals—could support consideration of SNG001 in treatment protocols. However, the absence of mortality benefit and the limited number of included trials underscore that this represents preliminary evidence requiring confirmation in larger populations.",
-      "evidence": "Design: Systematic review and meta-analysis of randomized controlled trials. Sample size: 1,055 participants across four RCTs. Major limitations: Only two trials provided hospitalization data, limiting precision of that estimate. No mortality benefit detected, suggesting SNG001 may not reduce the most severe outcomes. Generalizability uncertain in vaccinated and previously infected cohorts, as noted by authors. Full-text assessment not conducted in this briefing.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43053745/",
+      "why": "CRT response remains unpredictable in clinical practice despite being a guideline-recommended therapy. If confirmed, CMR-based scar assessment could inform patient selection before implantation and help set realistic outcome expectations. This work contributes to the growing interest in imaging biomarkers to personalize device therapy decisions, potentially reducing implantation in those unlikely to respond.",
+      "evidence": "Observational cohort design. Total sample: 890 patients (543 responders, 347 non-responders) across 13 studies. Quality assessed using Newcastle-Ottawa Scale. Primary limitation: heterogeneity across studies is acknowledged but specific sources and magnitude are not fully detailed in the abstract. The abstract does not report p-values, confidence intervals for the scar burden finding, or the statistical heterogeneity measure (I²). Whether all studies used identical CMR protocols, scar quantification methods, or CRT response definitions is not stated. The temporal relationship between CMR and implantation is not specified.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43096150/",
       "date": "Recently indexed in PubMed",
       "featured": false,
-      "journal": "Pulmonology",
-      "pmid": "43053745",
-      "doi": "10.1080/25310429.2026.2765991"
+      "journal": "Clinical cardiology",
+      "pmid": "43096150",
+      "doi": "10.1002/clc.70521"
     },
     {
-      "id": "618f5a96fe010503",
+      "id": "2ba66d69f1adf6bf",
       "category": "Internal Medicine Research",
-      "tag": "VASCULAR ASSESSMENT; GESTATIONAL HYPERTENSION; PREECLAMPSIA; POSTPARTUM CARDIOVASCULAR RISK",
+      "tag": "TUBERCULOSIS VACCINE IMMUNOGENICITY",
       "readTime": 3,
-      "title": "Non-invasive vascular assessment in gestational hypertension and preeclampsia during pregnancy and the postpartum period: a systematic review.",
-      "dek": "A systematic review of 49 studies finds that non-invasive vascular imaging techniques can detect structural and functional abnormalities in blood vessels during and after pregnancies complicated by gestational hypertension or preeclampsia, though their value for predicting future cardiovascular disease remains uncertain.",
+      "title": "Host and environmental factors associated with the immunogenicity of two candidate TB vaccine boosting regimens, ChAdOx1 85 A - MVA85A and BCG revaccination, in Ugandan adolescents.",
+      "dek": "In Ugandan adolescents, prenatal and childhood infections and biological sex were associated with differing immune responses to two tuberculosis vaccine-boosting strategies.",
       "summary": [
-        "This systematic review searched five major databases through May 2024 for studies using non-invasive vascular assessment methods—including pulse-wave velocity, carotid intima-media thickness, flow-mediated dilation, ophthalmic artery Doppler, and retinal imaging—in pregnant or postpartum women. The analysis included 49 studies involving 32,683 participants. Due to heterogeneous study designs and methods, findings were synthesized narratively rather than meta-analytically.",
-        "Women with gestational hypertension showed consistent signs of arterial stiffness (elevated pulse-wave velocity and augmentation index), reduced endothelial function (decreased flow-mediated dilation), and increased carotid intima-media thickness during pregnancy and postpartum. Some vascular abnormalities persisted from weeks to years after delivery, and retinal imaging detected altered vessel caliber in some women up to six years postpartum. Ophthalmic artery Doppler findings were more variable across studies.",
-        "The authors conclude that non-invasive vascular assessment can identify macrovascular, microvascular, and endothelial dysfunction in women with hypertensive pregnancy disorders. However, they note that evidence is currently insufficient to use these measurements as independent predictors of future cardiovascular events. Standardized, prospective longitudinal studies with consistent methodology are needed to establish clinical and prognostic value."
+        "This randomized phase 2a trial (TB042) enrolled 60 BCG-vaccinated Ugandan adolescents to compare immunogenicity of two TB vaccine-boosting regimens: ChAdOx1 85A-MVA85A (C-M, n=30) versus BCG revaccination (n=30). Immune responses were measured by interferon-gamma ELISpot and IgG antibody responses to multiple TB antigens over 224 days.",
+        "In the C-M arm, in-utero Schistosoma mansoni exposure was associated with reduced Ag85A-specific interferon-gamma and antibody responses; maternal BCG scarring predicted higher PPD-specific antibodies; male participants showed higher interferon-gamma and antibody responses across multiple antigens than females; and childhood malaria correlated with lower responses to several antigens. In the BCG revaccination arm, pre-existing BCG scarring associated with higher Ag85A interferon-gamma responses, while childhood worm infections were associated with lower interferon-gamma but higher Ag85A antibody responses.",
+        "The authors interpreted these exploratory findings as evidence that prenatal and early-life infection exposures and biological sex influence TB vaccine-induced immunity during adolescence in a tropical setting. They acknowledge findings require validation in larger studies accounting for confounding factors."
       ],
-      "why": "This review highlights an important gap: women with gestational hypertension and preeclampsia face elevated long-term cardiovascular risk, yet current clinical practice lacks validated biomarkers to identify high-risk individuals for preventive intervention. The persistence of vascular abnormalities after pregnancy suggests that pregnancy-related hypertension may unmask underlying vascular dysfunction. Understanding which vascular assessment techniques best predict cardiovascular outcomes could inform postpartum surveillance strategies and risk stratification, though the review makes clear that individual test results cannot currently guide clinical decisions.",
+      "why": "Understanding how maternal infections, childhood exposures, and sex influence vaccine responses may help explain the reduced immunogenicity of TB booster vaccines in low-resource tropical settings compared to temperate regions. This could inform design of more effective vaccination strategies or predict which populations may need alternative approaches, though the findings are preliminary and observational within a small trial.",
       "evidence": {
-        "design": "Systematic review of observational studies (design types not fully specified in abstract)",
-        "sample_size": "49 studies, 32,683 total participants",
-        "major_limitations": [
-          "Substantial heterogeneity in study design, methodology, and measurement protocols prevented pooled meta-analysis",
-          "Inconsistent findings across studies, particularly for ophthalmic artery Doppler",
-          "No data provided on study quality assessment or risk of bias",
-          "Abstract does not specify follow-up duration for individual studies or whether cohort studies were prospective or retrospective",
-          "No effect sizes, confidence intervals, or statistical comparisons reported",
-          "Insufficient evidence stated by authors regarding use as independent cardiovascular predictors"
-        ]
+        "design": "Randomized open-label phase 2a trial with stratified analysis by trial arm",
+        "sample_size": "60 adolescents (28-29 analyzed per arm)",
+        "analysis": "Trial-arm stratified linear regression with bootstrapping; 95% confidence intervals reported for geometric mean ratios",
+        "limitations": [
+          "Small sample size limits statistical power",
+          "Open-label design introduces potential bias",
+          "Findings are exploratory and acknowledged by authors as requiring validation",
+          "Study population limited to Uganda; generalizability uncertain",
+          "Authors note confounding may not be adequately accounted for",
+          "Full-text inaccessible; additional methodologic detail unavailable"
+        ],
+        "uncertainty": "No p-values provided in abstract; confidence intervals reported but magnitude of clinically meaningful differences unclear; whether observed associations represent causal relationships unknown"
       },
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43007046/",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43077983/",
       "date": "Recently indexed in PubMed",
       "featured": true,
-      "journal": "Hypertension in pregnancy",
-      "pmid": "43007046",
-      "doi": "10.1080/10641955.2026.2746699"
+      "journal": "Vaccine",
+      "pmid": "43077983",
+      "doi": "10.1016/j.vaccine.2026.129379"
     },
     {
-      "id": "eabadced41cbc611",
+      "id": "41a27a283191810e",
       "category": "Internal Medicine Research",
-      "tag": "ANTICOAGULATION CIRRHOSIS DECOMPENSATION",
+      "tag": "DRUG-DRUG INTERACTION",
       "readTime": 3,
-      "title": "Apixaban reduces hepatic decompensation in patients with cirrhosis (ApiHep): A randomized controlled trial.",
-      "dek": "A randomized controlled trial found that apixaban, a direct oral anticoagulant, reduced hepatic decompensation in patients with moderate-to-advanced cirrhosis without increasing bleeding risk over one year.",
+      "title": "Focused Review: Clinically Relevant Interactions Between Direct Oral Anticoagulants (DOACs) and Systemically Administered Azole Antifungals.",
+      "dek": "A focused review of published studies and product data evaluating how azole antifungals affect the blood levels and safety of direct oral anticoagulants.",
       "summary": [
-        "This open-label randomized controlled trial with blinded endpoint assessment enrolled 134 adults (ages 18–60) with cirrhosis (Child-Pugh B or C stage, excluding those with splenoportal axis thrombosis). Participants were randomly assigned to receive either apixaban 2.5 mg twice daily plus standard medical therapy (n=67) or standard medical therapy alone (n=67) for 12 months.",
-        "Patients receiving apixaban experienced significantly lower rates of hepatic decompensation (33.1% vs. 54.3%; absolute risk reduction 21.2%, p=0.013). Secondary outcomes—including ascites, hepatic encephalopathy, and variceal bleeding—showed numerically lower rates in the apixaban group but did not reach statistical significance. No significant differences in all-cause or liver-related mortality were detected. Adverse events, any bleeding, and major bleeding occurred at similar rates between groups (55.2% vs. 53.7%, 41.8% vs. 46.3%, and 9.0% vs. 11.9%, respectively).",
-        "These findings suggest anticoagulation with apixaban may help prevent clinical decompensation in patients with moderate-to-advanced cirrhosis without an apparent increase in hemorrhagic complications. However, the trial does not establish whether apixaban improves survival or defines optimal patient selection, and the generalizability beyond the enrolled age range (18–60 years) remains uncertain."
+        "This was a focused systematic review examining drug-drug interactions (DDI) between DOACs and systemically administered azole antifungals. The authors searched PubMed, screened titles, abstracts, and full texts using Covidence, performed cross-reference searches, and reviewed product characteristics summaries for unpublished quantitative DDI data.",
+        "Among 20 of 28 DOAC-azole pairs with available data, azole antifungals increased DOAC exposure (measured by AUC) by between 0% and 160%, with substantial variation depending on the specific drug combination. Ketoconazole was the most extensively studied azole and consistently produced the largest increases in DOAC blood concentrations.",
+        "The findings indicate that DOACs and azole antifungals interact through shared metabolic pathways (CYP3A4 and P-glycoprotein), potentially increasing DOAC levels and bleeding risk. The magnitude of this interaction differs considerably between specific pairs, suggesting that some combinations pose greater clinical concern than others."
       ],
-      "why": "The traditional concern that anticoagulation worsens bleeding in cirrhosis may not apply uniformly to all direct oral anticoagulants or patient groups. If confirmed in larger studies, apixaban could inform discussions about managing thrombotic risk and preventing decompensation in select cirrhosis patients. This work contributes to evolving evidence on anticoagulation safety in advanced liver disease but should not direct individual clinical decisions without review of the complete literature and patient factors.",
-      "evidence": "Randomized controlled trial (blinded endpoint assessment); n=134 (67 per group). Major limitations include open-label design for treatment allocation, restriction to ages 18–60 (limiting applicability to older patients), exclusion of those with splenoportal axis thrombosis, and lack of mortality benefit at one year. The abstract does not provide information on trial registration date, follow-up completion rates, baseline imbalances, or subgroup analyses. Uncertainty persists regarding durability beyond 12 months, long-term safety, and applicability to other oral anticoagulants.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43056610/",
+      "why": "Clinicians managing patients requiring both anticoagulation and systemic antifungal therapy need to understand which DOAC-azole combinations carry higher interaction risk. The wide range of reported effects (0–160% AUC increase) suggests that generic guidance may be insufficient and that drug-specific recommendations could inform dose adjustment decisions or alternative antifungal selection. This review provides context for discussions about monitoring intensity or therapeutic strategy when both drug classes are necessary.",
+      "evidence": "This is a focused systematic review (not a primary trial). Eleven published human DDI studies were included. Quantifiable AUC data were available for 20 of 28 DOAC-azole pairs; the abstract does not specify whether the remaining 8 pairs had qualitative data only or insufficient information. No sample sizes, confidence intervals, or statistical analyses are reported in the abstract. Major limitations include reliance on published literature (which may underrepresent negative or small studies) and incomplete quantitative data for some drug pairs. The degree of heterogeneity in study designs and populations among the 11 included studies is not described.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43108912/",
       "date": "Recently indexed in PubMed",
       "featured": false,
-      "journal": "Hepatology communications",
-      "pmid": "43056610",
-      "doi": "10.1097/HC9.0000000000001088"
+      "journal": "Basic & clinical pharmacology & toxicology",
+      "pmid": "43108912",
+      "doi": "10.1111/bcpt.70351"
     },
     {
-      "id": "f8cba555a9810dbf",
+      "id": "c52fd5fdae86da6d",
       "category": "Internal Medicine Research",
-      "tag": "ALCOHOL-ASSOCIATED LIVER DISEASE; TRANSIENT ELASTOGRAPHY; ABSTINENCE",
+      "tag": "OBESITY GENETICS",
       "readTime": 3,
-      "title": "Alcohol abstinence and liver stiffness by vibration-controlled transient elastography: A systematic review and meta-analysis.",
-      "dek": "A systematic review and meta-analysis of 11 studies found that liver stiffness measured by transient elastography decreases within 7 days of alcohol cessation but shows modest overall improvement, while relapse is associated with increases in stiffness.",
+      "title": "Association of FTO rs17817449 and LEPR rs1137101 Polymorphisms With Obesity and Type 2 Diabetes in Bangladeshi Adults: A Case-Control Study With Meta-Analysis.",
+      "dek": "FTO and LEPR genetic variants showed no significant association with obesity in Bangladeshi adults, though FTO rs17817449 showed minimal association with type 2 diabetes in obese individuals.",
       "summary": [
-        "This systematic review searched MEDLINE, EMBASE, and Cochrane databases from 1996 to 2024 for studies with paired vibration-controlled transient elastography (VCTE) measurements in adults who stopped drinking or relapsed. Eleven studies comprising 1,557 patients met inclusion criteria. VCTE is a non-invasive ultrasound technique that measures liver stiffness as a proxy for fibrosis and inflammation.",
-        "In patients who remained abstinent, mean liver stiffness decreased by 1.95 kPa at 7 days, 2.30 kPa at 30 days, and 2.76 kPa after 56 days (pooled effect size −0.13 SD units). The most substantial change occurred early: the first week showed significant reduction (−0.21 SD units), while later follow-up showed minimal additional improvement (−0.11 SD units, not statistically significant). Conversely, patients who relapsed showed increases in liver stiffness: +0.86 kPa at 30 days and +0.40 kPa after 56 days (pooled effect size +0.18 SD units).",
-        "These directionally opposite changes in liver stiffness with abstinence versus relapse align with the concept of alcohol-associated inflammatory liver injury. However, the authors note uncertainty about whether these stiffness changes correlate with actual histologic fibrosis, since the studies did not include paired liver biopsy data to validate the elastography findings."
+        "This case-control study enrolled 624 Bangladeshi participants (378 with obesity, 246 healthy controls) to examine whether two common genetic variants—FTO rs17817449 and LEPR rs1137101—were associated with obesity and type 2 diabetes. Genotyping was performed using PCR-RFLP methodology. The study also conducted a meta-analysis incorporating 13 prior studies on FTO and 7 on LEPR.",
+        "FTO rs17817449 showed no significant association with obesity across all genetic models tested. Among obese participants, the FTO GG genotype and G allele showed minimal unadjusted associations with type 2 diabetes (crude OR 2.01 and 1.41, respectively), but these associations did not persist after adjustment for age, sex, BMI, family history of diabetes, or correction for multiple testing. LEPR rs1137101 demonstrated no association with either obesity or type 2 diabetes.",
+        "The meta-analysis found no statistically significant overall associations for either polymorphism with the studied outcomes. The authors concluded that these variants are not associated with obesity in this Bangladeshi population, though a minimal association between FTO rs17817449 and type 2 diabetes in obese individuals warrants investigation in larger cohorts."
       ],
-      "why": "Alcohol-associated liver disease represents a major cause of preventable liver morbidity and mortality, and understanding the trajectory of liver injury reversal could inform discussions with patients about the timing and expected benefits of abstinence. The finding of rapid early improvement in liver stiffness may provide patients with objective feedback during the critical early period of alcohol cessation. The apparent plateau after 7 days and the increase with relapse underscore the importance of sustained abstinence. However, the modest absolute changes and uncertainty about their relationship to true fibrosis progression mean these measurements should be interpreted cautiously and not as standalone indicators of liver health.",
-      "evidence": "Systematic review and meta-analysis of 11 observational studies (n=1,557 patients total) with paired VCTE assessments. The search strategy was comprehensive across major databases over 28 years. Major limitations: (1) the studies included were observational rather than randomized, raising potential for confounding and selection bias; (2) ROBINS-I was used to assess bias, but specific results are not reported in the abstract; (3) the absolute changes in liver stiffness are small and their clinical significance is unclear; (4) no paired histology was available to validate whether stiffness changes reflect true changes in fibrosis; (5) the abstract does not specify follow-up duration ranges, population characteristics, or heterogeneity measures; (6) the mechanism underlying rapid early improvement (inflammation vs. fibrosis reduction) cannot be determined from stiffness measurement alone.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43056600/",
+      "why": "Genetic associations with obesity and type 2 diabetes vary substantially across different populations. This population-specific study helps clarify whether findings from predominantly European ancestry cohorts generalize to South Asian populations. Understanding which genetic variants do or do not contribute to cardiometabolic disease risk in Bangladeshi individuals may inform discussion of precision medicine approaches and polygenic risk estimation in diverse populations, though findings would require replication before clinical application.",
+      "evidence": "Case-control observational study with 624 total participants. Major limitations include: small sample size for genetic association studies, lack of information on adjustment strategies and their impact on effect estimates, wide confidence intervals around point estimates suggesting imprecision, and absence of details on Hardy-Weinberg equilibrium testing, linkage disequilibrium assessment, or replication in an independent Bangladeshi cohort. The meta-analysis included heterogeneous prior studies but specific details on heterogeneity estimates and publication bias results are not provided in the abstract. No registration information or funding details are stated.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43108636/",
       "date": "Recently indexed in PubMed",
       "featured": false,
-      "journal": "Hepatology communications",
-      "pmid": "43056600",
-      "doi": "10.1097/HC9.0000000000001085"
+      "journal": "Endocrinology, diabetes & metabolism",
+      "pmid": "43108636",
+      "doi": "10.1002/edm2.70403"
     },
     {
-      "id": "192565517f90432b",
+      "id": "edd983e88ad2580f",
       "category": "Internal Medicine Research",
-      "tag": "RARE KIDNEY DISEASE PREGNANCY OUTCOMES",
+      "tag": "METABOLIC SYNDROME; PHYSICAL ACTIVITY; SEDENTARY BEHAVIOR; INTERVENTION REVIEW",
       "readTime": 3,
-      "title": "Gitelman syndrome complicated by pregnancy: clinical management and maternal-fetal outcomes - a systematic review.",
-      "dek": "A systematic review of 56 studies examining maternal and fetal complications, management strategies, and outcomes in pregnancies complicated by Gitelman syndrome.",
+      "title": "Interventions Targeting Accelerometry-Measured Physical Activity and Sedentary Behavior in Working-Age Individuals With Metabolic Syndrome: A Systematic Review.",
+      "dek": "A systematic review of 10 studies found that most interventions targeting physical activity and sedentary behavior in working-age adults with metabolic syndrome focused on physical activity alone and did not incorporate the full range of exercise types recommended by national guidelines.",
       "summary": [
-        "This systematic review, conducted according to PRISMA 2020 guidelines, searched four databases (PubMed, Web of Science, Embase, CNKI) through December 31, 2025, for studies of Gitelman syndrome in pregnancy. The analysis included 56 studies reporting 96 pregnancies in 81 women across 19 countries. Data were analyzed descriptively, with categorical variables reported as frequencies and continuous variables as mean ± SD or median (range).",
-        "Among pregnancies with available outcome data, maternal complications were reported in some pregnancies: gestational diabetes mellitus (11.5%), oligohydramnios (9.4%), and preeclampsia/HELLP syndrome (3.1%). Fetal and neonatal complications included preterm birth (16.7%), growth restriction (5.2%), and fetal/neonatal death (4.2%). Pregnancies with preconception diagnosis appeared to have lower rates of gestational diabetes (6.3% vs 18.4%) and fetal/neonatal death (0% vs 8.2%), though the authors note these comparisons were descriptive and exploratory only. Oral potassium and magnesium supplementation were primary treatments; potassium-sparing diuretics were used in 16 pregnancies (18 exposures) with no reported malformations, though safety remains unestablished. Vaginal delivery occurred in 51.2% and Cesarean delivery in 48.8%.",
-        "The authors conclude that preconception counseling and multidisciplinary care with close electrolyte monitoring and individualized supplementation may benefit pregnancies with Gitelman syndrome, but evidence is substantially limited by reliance on case-report data, publication bias, and outcome heterogeneity. Larger prospective studies with standardized outcome reporting are needed."
+        "This systematic review examined interventions designed to increase physical activity and/or reduce sedentary behavior in working-age adults with metabolic syndrome across clinical, workplace, community, and combined settings. The authors searched seven databases through August 2026 and selected 10 primary research studies involving 1,849 adults that used device-measured outcomes. Eight studies employed randomized controlled trial designs.",
+        "Among the 10 included studies, 9 examined physical activity interventions. Four studies reported statistically significant improvements in physical activity. Only one intervention improved all five metabolic syndrome components (blood pressure, lipids, glucose, waist circumference, and triglycerides), while other studies showed improvements in individual components, with waist circumference being the most consistently improved. Four studies that assessed body composition reported reductions in fat mass or visceral adiposity and increased muscle-to-fat-mass ratio.",
+        "The authors note that none of the reviewed interventions incorporated both muscle-strengthening and aerobic exercise as recommended by the Physical Activity Guidelines for Americans. Most addressed physical activity alone despite evidence that physical activity and sedentary behavior are independent risk factors for metabolic syndrome. The review concludes that multicomponent interventions combining resistance exercise, aerobic exercise, sedentary behavior reduction, and nutrition may better address metabolic syndrome prevention and management."
       ],
-      "why": "Gitelman syndrome is a rare genetic disorder affecting electrolyte balance; pregnancy can amplify existing imbalances and potentially increase risks. This review synthesizes scattered case reports to identify complications warranting clinical attention and management approaches. The findings suggest potential value of preconception diagnosis and coordination of care, which may inform counseling discussions with affected women planning pregnancy. However, the limited evidence base means individualized assessment and specialized nephrology/maternal-fetal medicine consultation remain important.",
-      "evidence": "Systematic review of observational studies (predominantly case reports). Sample: 96 pregnancies from 56 studies in 81 women. Major limitations: (1) evidence drawn almost entirely from case reports with inherent publication and selection bias; (2) heterogeneous reporting of outcomes and management; (3) descriptive analysis without adjusted comparisons or formal statistical testing; (4) apparent comparisons (preconception diagnosis cohorts) are exploratory and not statistically rigorous; (5) no information provided on methodological quality of included studies or assessment of bias; (6) incomplete outcome data for some pregnancies. The safety profile of potassium-sparing diuretics in pregnancy remains unestablished despite 18 exposures reported.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43050710/",
+      "why": "This systematic review is relevant to clinicians managing metabolic syndrome in working-age populations because it identifies a gap between current intervention practice and evidence-based physical activity guidelines. The finding that most studies focused on physical activity without addressing sedentary behavior or incorporating both aerobic and resistance training suggests opportunities to design more comprehensive interventions. The review highlights the feasibility of delivering interventions across diverse settings (workplace and community) and suggests that body composition improvements may be achievable across different intervention types.",
+      "evidence": "Systematic review of 10 randomized controlled trials and other primary research studies (total N=1,849). Major limitations include: heterogeneity in intervention types and outcome measures across studies, which limits ability to synthesize results quantitatively; no meta-analysis reported; variation in device-measured physical activity and sedentary behavior assessment methods; and limited detail provided in the abstract regarding study quality appraisal or risk of bias assessment. The abstract does not specify whether a registered protocol existed. Full text review would be needed to assess completeness of data extraction and potential publication bias.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43108577/",
       "date": "Recently indexed in PubMed",
       "featured": false,
-      "journal": "Renal failure",
-      "pmid": "43050710",
-      "doi": "10.1080/0886022X.2026.2751914"
+      "journal": "Endocrinology, diabetes & metabolism",
+      "pmid": "43108577",
+      "doi": "10.1002/edm2.70400"
     },
     {
-      "id": "0026a71e2d422807",
+      "id": "0967c8a96507a537",
       "category": "Internal Medicine Research",
-      "tag": "MELANOMA PROGNOSIS BIOMARKER",
+      "tag": "ANTIHYPERTENSIVE TREATMENT—HIV",
       "readTime": 3,
-      "title": "Expression of Ki-67 as a Prognostic Marker in Cutaneous Melanoma: A Systematic Review.",
-      "dek": "A systematic review of 18 studies found that high Ki-67 expression, a marker of cell proliferation, is associated with adverse prognostic features and survival outcomes in cutaneous melanoma, though measurement variability limits definitive conclusions.",
+      "title": "Comparative effectiveness of blood pressure-lowering interventions in adults living with HIV: a systematic review and network meta-analysis.",
+      "dek": "A network meta-analysis of 14 randomized trials found limited evidence that calcium channel blockers and care-delivery strategies modestly reduce systolic blood pressure in adults with HIV, with no intervention clearly superior to others.",
       "summary": [
-        "This systematic review synthesized evidence from 18 retrospective cohort studies published between January 2000 and December 2024, involving 3622 patients across Europe, China, and the United States. The review examined whether Ki-67 labeling index—a measure of tumor cell proliferation—could predict prognosis in cutaneous melanoma, following standardized systematic review guidelines (PRISMA 2020).",
-        "High Ki-67 expression was frequently associated with adverse clinical features including increased Breslow thickness (tumor depth) and lymph node metastasis. In several studies, Ki-67 functioned as an independent predictor of survival, suggesting prognostic value beyond established markers.",
-        "The authors concluded Ki-67 warrants consideration as a prognostic marker for melanoma. However, substantial heterogeneity in cutoff values and staining protocols across studies limited comparability. The Quality In Prognosis Studies tool assessment identified low-to-moderate bias risk, with confounding variables and inconsistent biomarker measurement as the most frequent methodological limitations."
+        "This systematic review and network meta-analysis searched multiple databases through May 2026 for randomized controlled trials evaluating blood pressure-lowering interventions in adults living with HIV. Fourteen trials involving 13,204 participants across 10 countries were included; nine trials (5,082 participants) contributed systolic blood pressure data and four trials (2,613 participants) contributed diastolic blood pressure data. Interventions were grouped into three categories: pharmacological, lifestyle, and care-delivery strategies.",
+        "Calcium channel blockers (specifically amlodipine, evaluated in one trial of 242 adults with prehypertension) reduced systolic blood pressure by 5.89 mmHg compared with control (95% CI −9.03 to −2.75; low certainty). Care-delivery strategies (six trials, 4,743 participants) produced smaller reductions of 1.51 mmHg (95% CI −2.70 to −0.32; low certainty). Lifestyle interventions (two trials, 97 participants) showed a non-significant reduction of 4.44 mmHg (95% CI −9.64 to 0.75; very low certainty). No intervention significantly reduced diastolic blood pressure, and direct comparisons between active interventions were unavailable.",
+        "The authors conclude that randomized evidence specific to blood pressure management in people with HIV remains limited. While a single trial supports amlodipine in adults with prehypertension on dolutegravir-based therapy, the available data do not demonstrate that any intervention is superior to another. The review identifies a substantial evidence gap, particularly for trials of antihypertensive treatment in people with HIV and established hypertension in sub-Saharan Africa."
       ],
-      "why": "Ki-67 is routinely available through immunohistochemistry and could potentially enhance prognostic stratification of melanoma patients if standardized protocols were established. This review acknowledges both the promise of Ki-67 as a proliferation marker and the current evidence gaps that prevent its definitive clinical integration alongside established markers like Breslow thickness.",
-      "evidence": "Design: Systematic review of retrospective cohort studies (n=18 studies, 3,622 patients total). Major limitations: substantial variability in Ki-67 cutoff thresholds and immunostaining methods across studies; inconsistent confounder adjustment; heterogeneity limiting direct comparison of results. No meta-analysis effect sizes reported in abstract. Risk of bias assessed as low-to-moderate overall, but confounding and measurement inconsistency identified as recurring problems.",
-      "source": "https://pubmed.ncbi.nlm.nih.gov/43049512/",
+      "why": "Hypertension is now the most prevalent modifiable cardiovascular risk factor in adults with HIV, and cardiovascular disease has become a leading cause of death in this population, surpassing AIDS-defining illness in many settings. This synthesis highlights how few rigorous trials have directly examined blood pressure-lowering strategies tailored to people with HIV. The findings may inform discussions about whether general hypertension guidelines apply to this population, whether HIV-specific drug interactions affect antihypertensive efficacy, and what priority should be assigned to future comparative effectiveness research in this high-risk group.",
+      "evidence": "Design: Systematic review and random-effects frequentist network meta-analysis of randomized controlled trials. Sample size: 14 RCTs, 13,204 total participants; 9 trials (5,082 participants) for systolic blood pressure outcomes; 4 trials (2,613 participants) for diastolic blood pressure outcomes. Major limitations: (1) Very limited trial evidence, particularly only one trial for the CCB analysis; (2) All comparisons between active interventions were indirect (trials did not head-to-head compare different drug classes or intervention types); (3) Certainty of evidence ranged from low to very low; (4) Considerable heterogeneity for diastolic blood pressure outcomes (I² = 79%); (5) Small sample size for lifestyle interventions (97 participants across two trials); (6) No trial registration information provided in the abstract. The review does not establish whether findings apply to people with HIV and established hypertension versus prehypertension.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43094231/",
       "date": "Recently indexed in PubMed",
       "featured": false,
-      "journal": "The American Journal of dermatopathology",
-      "pmid": "43049512",
-      "doi": "10.1097/DAD.0000000000003172"
+      "journal": "HIV research & clinical practice",
+      "pmid": "43094231",
+      "doi": "10.1080/25787489.2026.2765964"
     },
     {
-      "id": "b2d68c70135f8c46",
+      "id": "9973f38b2cf2e1fd",
       "category": "AI & Technology",
-      "tag": "AI & TECHNOLOGY",
+      "tag": "AI HARDWARE COMPETITION",
       "readTime": 3,
-      "title": "Amid Anthropic’s IPO, Google, Microsoft and OpenAI Drop New AI Models - CNET",
-      "dek": "Major AI companies Google, Microsoft, and OpenAI released new artificial intelligence models as AI startup Anthropic prepared for its initial public offering.",
+      "title": "The AI hardware loop that threatens Nvidia's future, even with Jensen Huang back - Business Insider",
+      "dek": "Nvidia faces structural competitive pressures in AI chip manufacturing that may persist despite CEO Jensen Huang's leadership, according to Business Insider analysis.",
       "summary": [
-        "According to CNET's report, three leading AI developers announced new model releases during a period when Anthropic, another prominent AI company, was pursuing an IPO. The timing coincided with significant activity in the competitive AI development landscape.",
-        "The report indicates this represents continued rapid advancement and competition among major technology companies in artificial intelligence capabilities. However, specific details about the new models' features, capabilities, or performance metrics are not available from this headline and feed description alone."
+        "Business Insider reports that Nvidia confronts a competitive cycle in artificial intelligence hardware that could challenge its market dominance. The article suggests structural factors in the AI chip industry may limit Nvidia's long-term advantages, even with experienced leadership at the helm.",
+        "The briefing indicates concerns about how rapidly competitors can develop alternative AI processors and how customers' hardware investments influence purchasing decisions. The piece frames these as systemic industry dynamics rather than company-specific challenges."
       ],
-      "why": "This matters because it shows the accelerating pace of AI development among tech giants and signals ongoing market competition in the AI sector. Anthropic's IPO would represent a major milestone for the AI industry's financial maturation.",
-      "evidence": "Evidence quality is limited: This briefing is based on headline and feed description only. The full CNET article was not accessible for review. No specific model names, release dates, technical specifications, or verified performance claims can be confirmed from available information.",
-      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORnhfSEI1RENvMW1jMExyT2ZQSjNabEF3dGgxQjc2RHVacnJYN2VadzJMSURlTDhNbk05aHJ5cXBMbWZRWFJjZ3U2WUwyMkhBRDZlQVdWc19tV3BxQ3Q0amxxWnpLUDdSU3JiQmVzamU4RURlTlZDZmxkZDBLUmFYZjJJM3dnWnR1RnpQRHdPdk42RjhjZ0pLTW90SQ?oc=5",
-      "date": "Thu, 19 Nov 2026 16:53:00",
+      "why": "Nvidia's market value and profitability depend heavily on sustained demand for its AI processors. Understanding competitive pressures helps investors, customers, and technology observers assess the company's future competitive position and the AI hardware market structure.",
+      "evidence": "This briefing is based on headline and feed description only. The full article content was not accessible for review. Claims about specific competitive threats, market dynamics, or strategic challenges cannot be verified without reading the complete reporting. Business Insider is an established business news outlet, but specific evidence quality and supporting data remain unconfirmed.",
+      "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRFl5SmFsSF9vTHJRTHRObUprWG5EUHpzTTBNQkpmMHNKYndvRTdDZjNXcjZqdkh6VElwZ3U0b3NBVzFSQ0Q2MUtuay0zaXN1Y0FsVVluWVZDX0djb19QTUhPbWptYnZ3dDZuTkN1bmxIemh5Tkw1VW9LMktCZEtmVGVGNjExUVlYSlNRd21rNktaVG5UZDZMXzZWdVNicGo5Y0I4OA?oc=5",
+      "date": "Tue, 24 Nov 2026 10:00:00",
       "featured": true
     },
     {
-      "id": "dca7411650f82999",
+      "id": "34875120291cca22",
+      "category": "AI & Technology",
+      "tag": "AI REGULATION",
+      "readTime": 3,
+      "title": "On ChatGPT's 4th birthday, OpenAI joins Anthropic in calling for AI limits - Mashable",
+      "dek": "OpenAI and Anthropic, two major AI companies, are publicly calling for regulatory limits on artificial intelligence development as ChatGPT reaches its fourth anniversary.",
+      "summary": [
+        "On December 1, 2026, OpenAI marked ChatGPT's fourth birthday by joining Anthropic in advocating for government oversight and limits on AI systems. Both companies have positioned themselves as supporters of AI regulation, a notable stance given their role in rapidly advancing the technology.",
+        "The timing of this announcement—coinciding with ChatGPT's anniversary—underscores ongoing industry debates about how to safely develop increasingly powerful AI systems. The specific regulatory measures being called for are not detailed in the available headline and description."
+      ],
+      "why": "This matters because major AI developers publicly supporting regulation could influence policy discussions and shape how governments approach AI governance. It also highlights tensions between companies advancing cutting-edge AI and those advocating for safety guardrails.",
+      "evidence": "Evidence quality is limited. The headline and source description provide basic facts about the announcement and timing, but the full article content is not available for review. The specific regulatory proposals, company statements, and context cannot be verified from this briefing alone.",
+      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCU3RCdXVjX204QS00bnFJVlFVdFRwR28xZE9uYmJiMWtLSzFLWG92R1ZScFdkcFduSzRnVzZvaHNEZ09EdHRJdUd4b0laSy1uS2dvNmxoTUQ4SWdpM0dKOGdBODZlYjBjcl9lUGV2ZTV6Skp1TjVKbXB0SGpjdw?oc=5",
+      "date": "Tue, 01 Dec 2026 02:17:56",
+      "featured": false
+    },
+    {
+      "id": "0bb1c652126e8e79",
+      "category": "AI & Technology",
+      "tag": "AI BUSINESS STRATEGY",
+      "readTime": 3,
+      "title": "The 10 Biggest AI Channel Moves Of 2026: OpenAI, Google, Anthropic, 7AI And More - CRN",
+      "dek": "Major artificial intelligence companies including OpenAI, Google, and Anthropic made significant strategic business moves in 2026, reshaping the competitive landscape of the AI industry.",
+      "summary": [
+        "According to CRN's reporting, the year 2026 saw ten major business developments among leading AI companies, with OpenAI, Google, Anthropic, and other firms announcing channel partnerships, organizational changes, or strategic initiatives that affected how they distribute and commercialize AI products and services.",
+        "The article identifies these moves as important milestones in the rapidly evolving AI sector, though specific details about each company's announcements are not accessible from the headline and source information provided. The reporting suggests these developments have implications for how AI technology reaches enterprise and consumer markets through various distribution channels.",
+        "CRN, a technology industry publication, covers business developments in the AI sector with focus on vendor strategies and market positioning. The specific nature and impact of each of the ten moves cannot be verified without access to the full article text."
+      ],
+      "why": "Understanding major business moves by leading AI companies helps track industry consolidation, competitive dynamics, and how AI products are being distributed to market. These channel and strategic decisions can signal future technology directions and competitive advantages.",
+      "evidence": "Limited to headline and publication source. Full article content needed to verify specific claims about each company's moves, their scale, and their market implications. CRN is an established industry publication, but details cannot be independently confirmed from this briefing alone.",
+      "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUkcyZ3phVVdRSldjS0NnYXdxdkk2Rng2WnJ5STFzbEFzdVJ6NkJMZ2c3RDJ4U3NuWVVldExDS2otdUtKYl9QaWdXY0VOVmx0b2hINnBHT2NiUWlEOS1pUlR4TldsR0Itc0xkb2x1eTBZRWxyQU1FSTNpQXUwNGkxLUc1ZjAzR2JubEo1OHFJMFBVM1VZLV9yVUJzTFEyV2hobXpQTTM4LUxhdnZfM3c?oc=5",
+      "date": "Mon, 30 Nov 2026 19:00:00",
+      "featured": false
+    },
+    {
+      "id": "26bd90e3963a5880",
       "category": "AI & Technology",
       "tag": "AI & TECHNOLOGY",
       "readTime": 3,
-      "title": "Anthropic prices its IPO at $83 per share, valuing the AI giant at $1.5 trillion - PBS",
-      "dek": "Anthropic, an AI safety company, has priced its initial public offering at $83 per share, resulting in a $1.5 trillion valuation.",
+      "title": "Anthropic | History, Controversies, & Claude AI - Britannica",
+      "dek": "Britannica provides an overview of Anthropic's history, the AI company behind Claude, including its founding and notable controversies.",
       "summary": [
-        "Anthropic announced pricing for its IPO at $83 per share, according to PBS reporting. This valuation places the AI company at $1.5 trillion, making it one of the most highly valued technology companies.",
-        "Anthropic is known for developing Claude, an AI assistant, with a stated focus on AI safety research. The company has previously raised significant funding from various investors before this public market debut."
+        "Anthropic is an AI safety company known for developing Claude, a large language model assistant. The briefing covers the company's establishment, key milestones, and its position in the broader AI industry landscape.",
+        "The article addresses controversies involving Anthropic, though specific details cannot be verified without access to the full Britannica entry. Such controversies in the AI sector typically relate to AI safety concerns, competitive practices, or public statements by leadership.",
+        "Claude AI remains one of the notable large language models available to users, competing with other systems in the market. Britannica's coverage likely contextualizes Anthropic within the evolving AI sector and regulatory environment."
       ],
-      "why": "This IPO represents a major milestone in the commercial AI sector and signals investor confidence in AI-focused companies. The valuation reflects the market's assessment of AI technology's potential economic impact and Anthropic's competitive position in the AI industry.",
-      "evidence": {
-        "quality": "Limited",
-        "source": "PBS reporting via Google News feed",
-        "limitations": "The source headline and feed description were provided, but the full article text was not available for review. Key details such as share offering size, timing, underwriters, and company justification for the valuation cannot be verified from this briefing. Market conditions and investor demand details are not confirmed."
-      },
-      "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeU03SllseEF3VVN3d3BKNTdnUGlTd1o1TUZZNG5NdjNvc0dHSE1veUwxdUhMNFJGbE01QlZJZ0RZNGl5akZYNGlWVVVXLVAxdkRLVjRHWUdyQXdNYjRCa29OeGtJS2tjWUNCNEJreEtuVXptOE9BQ2hHWEwzNmgyaU1DeW5fOGJYTVFEbnNEbThSV1lKMXNzeGotazNsWHBEZk1Mc0xUXzdqcDVoaE5EWkdESUw?oc=5",
-      "date": "Thu, 19 Nov 2026 00:54:39",
+      "why": "Understanding Anthropic's history and controversies is relevant as the company plays a significant role in AI development and safety discussions. This matters for those following AI industry developments, policy considerations, and the competitive landscape of AI assistants.",
+      "evidence": "This briefing relies on a Britannica headline and feed description only. The full article content is not available for review. Specific claims about controversies, historical events, or company details cannot be verified from this source reference alone. Readers should consult the full Britannica article for detailed evidence and citations.",
+      "source": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41Q1h2QkF0SGRpMFZSMVN5al9RNkhQLTR4MDc0cHJNbndmdndTbHE5cGswRFk4SS1JbVhmXzdWNm5KRDlJa3FiUkt6T01MZUNiTjhON2R6cFJtQQ?oc=5",
+      "date": "Tue, 24 Nov 2026 21:16:00",
       "featured": false
     },
     {
-      "id": "6a1a8a553ad44fc2",
+      "id": "691d1dc532efe083",
       "category": "AI & Technology",
-      "tag": "AI MARKETS",
+      "tag": "AI LEGAL DISPUTE",
       "readTime": 3,
-      "title": "Anthropic’s debut no cure for market’s AI negativity | Technology - San Francisco Examiner",
-      "dek": "Anthropic's market debut has not reversed broader investor skepticism about artificial intelligence sector valuations and profitability.",
+      "title": "OpenAI Countersues Apple, Accusing iPhone Maker of Stealing AI Hardware Trade Secrets - Law Commentary",
+      "dek": "OpenAI has filed a countersuit against Apple, alleging the tech giant misappropriated AI hardware trade secrets.",
       "summary": [
-        "Anthropic, an AI company founded by former OpenAI researchers, completed its initial public offering but failed to generate significant positive momentum for the broader AI sector amid ongoing concerns about market valuations.",
-        "The reported lack of market enthusiasm suggests investors remain cautious about AI company fundamentals, including path to profitability and competitive sustainability, despite continued technological advances.",
-        "This development reflects a broader pattern where individual company milestones have not translated into sustained confidence in the AI investment landscape as a whole."
+        "OpenAI has countersued Apple in an ongoing legal dispute, with the artificial intelligence company claiming that Apple has stolen proprietary AI hardware trade secrets. The specific details of which trade secrets are allegedly involved and the technical nature of the claims are not fully detailed in available briefing materials.",
+        "This countersuit represents an escalation in legal tensions between the two companies. The case involves complex intellectual property questions at the intersection of AI development and hardware manufacturing, fields where both companies operate at scale.",
+        "The litigation appears to be part of a broader dispute, though the original complaint from Apple and the full context of the disagreement require access to court filings for complete understanding."
       ],
-      "why": "Market sentiment toward AI investments influences funding availability for research and development, affects technology sector valuations, and signals investor confidence in the viability of AI business models.",
-      "evidence": "This briefing is based on a headline and feed description only; the full article was not accessed. Specific financial figures, analyst commentary, and detailed market data are not verified. The headline represents the news outlet's interpretation of events.",
-      "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTFdvTVlrTldvWnBzdnlpQWUwWEZQUS1kWjNFYWpRa1FwOXVDeERZRmlOazh1VVZCdFQ0MTdwSV9jOFhlU0hzRWhYS3RKZWhEOEVmYTVfLXlYX29TQWlPZk1tZk5idzlsTUxpQm9MMHJCZGJHS181eWdTd2VjT3k4OVczSDBjWXhMaWJVR3I2Mk1CS2RPdHRIZ3BTaUhNZmxVZUhJbVpReU5WTjlDMW1sM3dZd1lGVGhYYUs2UWRnQ3FTQnRKVVdzbUR4ZFZIQXpTLVcwckhrNVFITXVmaHc?oc=5",
-      "date": "Sun, 22 Nov 2026 12:00:00",
+      "why": "This case matters because it reflects growing competition and legal tensions in AI hardware development between major technology companies, with potential implications for how trade secrets are protected in the AI and semiconductor industries.",
+      "evidence": "Evidence quality is limited: This briefing is based on a news headline and feed description without access to the full article text, court documents, or detailed reporting. Claims about specific trade secrets and their nature cannot be verified from available materials. The substance, merits, and specific allegations remain unverified.",
+      "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSHFlV05aNlRKZW9IUS1tRHJ4X0tfbVpVQWRqMlBhNGp1UWlzY0l4RUxfWGJtYzBncFNmRF9KN3NoS0tGdGZ0RWhkcXhhSXY4S2tsazl3TTRjY0FEN2RuY2o2amp2aEtFbzlSclBTLUQ2Z1BIcnBOWThUNUttV1ZrZzI2NlFpeTJrMlNUcFFvQXcycUU?oc=5",
+      "date": "Sun, 29 Nov 2026 00:44:00",
       "featured": false
     },
     {
-      "id": "79217d6ead6b8909",
-      "category": "AI & Technology",
-      "tag": "AI TECHNOLOGY & FINANCE",
-      "readTime": 3,
-      "title": "Anthropic’s Debut Shows the Disconnect Between Wall Street and Silicon Valley - The New York Times",
-      "dek": "Anthropic's market debut reveals diverging views between Wall Street investors and Silicon Valley stakeholders on AI company valuations and business models.",
-      "summary": [
-        "Anthropic, an AI safety-focused company, went public, prompting analysis of how traditional financial markets and tech industry insiders assess AI company value differently. The disparity suggests disagreement over which metrics matter most—profitability timelines, technological capability, or other factors.",
-        "Wall Street and Silicon Valley appear to weigh risk, revenue potential, and competitive positioning differently when valuing AI firms. This disconnect reflects broader uncertainty about how AI companies should be evaluated as the sector matures."
-      ],
-      "why": "The divergence between investor groups signals ongoing questions about AI industry fundamentals, potential overvaluation, and what determines sustainable business success in rapidly evolving AI markets.",
-      "evidence": {
-        "strength": "Limited",
-        "limitations": "This briefing is based on headline and metadata only. The full New York Times article was not accessed. Specific data points, quotes, and analysis from the original reporting cannot be verified. Claims about investor sentiment and valuation disagreements should be confirmed by reading the complete article."
-      },
-      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUnA1cXB0NjhBTjNiX0FZT1UxUl9lZVpLSmlhWUZLMDRyMkkwazFrdmswZkpvNC1CdDVBYjIxU085UUhNUW0wT2xJcTE5Snk5WlduUmQtU1RPY0t4MDFFeHg5UndKVHBnZkYwNUJWMjROZGlqU19fN1lDQ09WUUZGZzgtNDh2Q3J0aU9TaU1ENm1iaURVYUE?oc=5",
-      "date": "Sat, 21 Nov 2026 10:03:45",
-      "featured": false
-    },
-    {
-      "id": "ac6313eda3855f3b",
-      "category": "AI & Technology",
-      "tag": "AI MARKET COMPETITION",
-      "readTime": 3,
-      "title": "Anthropic’s IPO filing reveals a strategy to undercut its AI rivals - Fast Company",
-      "dek": "Anthropic's recent IPO filing indicates the AI company plans to compete with rivals through cost reduction and pricing strategies.",
-      "summary": [
-        "Anthropic, an artificial intelligence company, has filed for an initial public offering (IPO). According to Fast Company's reporting on the filing, the company's strategic plans include measures to undercut competitors in the AI market.",
-        "The filing details suggest Anthropic intends to use pricing and operational efficiency as competitive advantages against other major AI developers. However, specific details about the company's exact strategies and financial projections cannot be verified without access to the complete IPO document.",
-        "This development reflects ongoing competition in the generative AI sector, where multiple companies are competing for market share and customer adoption."
-      ],
-      "why": "Anthropic's IPO and competitive strategy are significant because the company is a major player in AI development alongside firms like OpenAI and Google. Understanding how leading AI companies plan to compete helps stakeholders assess the trajectory of the AI industry and market dynamics.",
-      "evidence": "This briefing relies on Fast Company's reporting of Anthropic's IPO filing. The original filing document itself would be the primary source of verification. The article headline is the main evidence available; full details and specific claims within the article could not be independently verified without direct access to the reporting.",
-      "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWnpZQ1RnNUtIVkVDUHRzajhFNXpVejB1RTBEQV82blhheHZSdXpHYlhnM2lDR3dwakZSQUVPaHkxU2JfVXJfX0ZGNGJQRmhRUjV6M0gtTmJUSmdQQjdYYnBtaWpVd2VURVFTbi1IYXJrRmpHRTRxa1N1LWZBX3lpNkF0Z3dGMU5ReTk4UlNiWXZPT0hvbDk3bmVUSUJfWHU4Um5OUlhn?oc=5",
-      "date": "Thu, 19 Nov 2026 17:09:53",
-      "featured": false
-    },
-    {
-      "id": "a5190166429fa60e",
-      "category": "Gaming",
-      "tag": "GAMING & AI",
-      "readTime": 3,
-      "title": "Ex-Take Two boss believes that attitudes towards AI in game development will change for the better: 'We are one Toy Story moment away from consumer acceptance of AI' - PC Gamer",
-      "dek": "A former Take Two Interactive executive predicts that public acceptance of AI in video game development will improve significantly, comparing the potential shift to a transformative cultural moment like Toy Story.",
-      "summary": [
-        "According to PC Gamer's report, an ex-leader at Take Two Interactive (the company behind Grand Theft Auto and NBA 2K) expressed optimism about AI's future role in game development. The executive suggested that negative attitudes toward AI tools in gaming could shift dramatically, using the Toy Story films as a metaphor for how technology acceptance can change when consumers see compelling results.",
-        "The comment reflects ongoing industry debate about AI's applications in game creation. While some developers and studios are exploring AI for tasks like asset generation and dialogue writing, others have raised concerns about job displacement, copyright issues, and game quality. The executive's perspective represents one viewpoint in this broader conversation about AI's integration into creative industries.",
-        "The timing of these remarks comes as the gaming industry continues experimenting with AI tools and grapples with how consumers perceive their use. However, the full context of the executive's comments and specific proposals are not available in this news summary."
-      ],
-      "why": "AI's role in game development is a contested issue affecting developers, studios, and consumers. This statement from an industry figure suggests potential shifts in how the gaming community might view AI-assisted creation, which has implications for job practices, game quality standards, and consumer preferences.",
-      "evidence": "This briefing relies on a PC Gamer news report and the quoted opinion from an ex-Take Two executive. The claims represent one person's prediction rather than verified industry trends or consumer research. The full context and supporting details from the original article cannot be verified from this summary.",
-      "source": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOUGEwa2FFb2hGdGFEU3pWMEtDLXc2QXhhTXBOV0EzYUNRRVc0WVBMLUhsUFVCRXUxczVmdGh6WGRMZW82S1NoaEF6cDJ6eDlVamlpX2xQM0N4TFVjRW9ncFdzSlJCZDIxUHFiR1dNQ0RXaEludl9KN1BKSW02dVBzTUV1Nml1dmluLWF1SjRiTHRNdnRXQTVGV3lrblRYX1lOYjdtNm16WkUwOHlfeHdQZGRSMXc4ZVBkbDMxTlhpeGc5MlBLN2pjcG9Vc1B0clptR1o1eDd3U095ZlBTRWpNaUtIVm40bEVoZkdQTmhrT2stejBuWFVBLUM3VFIyVWswLUczSUxUZG9pRUwycWptcjg5SmZfUlB3UnpDbXdRM0dtaVVZb3E3M2k5QQ?oc=5",
-      "date": "Wed, 18 Nov 2026 17:49:59",
-      "featured": true
-    },
-    {
-      "id": "db28ada60cf6eada",
-      "category": "Gaming",
-      "tag": "AI & GAMING",
-      "readTime": 3,
-      "title": "A threat or a tool? How Midwest game developers view AI - The Daily Cardinal",
-      "dek": "Midwest-based game developers are divided on whether artificial intelligence represents an opportunity for innovation or a threat to jobs and creative work in the industry.",
-      "summary": [
-        "According to The Daily Cardinal, game developers in the Midwest region are grappling with conflicting views about AI's role in their field. The article explores how some see AI as a tool that could enhance development processes and create new possibilities, while others worry about potential job displacement and the devaluation of human creative work.",
-        "The reporting appears to capture the ongoing debate within the gaming industry about AI integration, particularly in regions like the Midwest where game development is a notable economic sector. Developers are considering how AI might affect workflows, employment, and the future direction of game creation."
-      ],
-      "why": "AI's integration into game development has significant implications for employment, creative practices, and the industry's economic health. Understanding how developers view these changes is important for policy discussions, workforce planning, and informed public debate about AI adoption in creative fields.",
-      "evidence": {
-        "quality": "Limited—full article text unavailable",
-        "details": "This briefing is based on headline and feed description only. The actual reporting, specific developer quotes, data, or examples cannot be verified.",
-        "limitations": "Cannot confirm specific claims, statistics, or the scope of developers surveyed. Reader should access the full article for complete information and context."
-      },
-      "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMV9QYVVDU2t5clB3NE5XeTRkZmQyald5WmZvcEJZZ1pobGFBSVpDZWJVbVdoUWxobHFXczFJb3VIeEt2UGxvbEUyWW8wdkloLXBOblJMMExqRU1saVJPUXNXeHpudnNCeV96ZG03bWZVS2lfQ3hwUDdNUVRUVHFJb2hiODVTRi1QSWVEdC1wZnViNnBnSGFCUGJPZktwaEp6aFE?oc=5",
-      "date": "Fri, 20 Nov 2026 09:00:00",
-      "featured": false
-    },
-    {
-      "id": "cc904741bd80c59b",
+      "id": "ac40e0cc66016e75",
       "category": "Gaming",
       "tag": "GAMING INDUSTRY",
       "readTime": 3,
-      "title": "Meet the company that finds Chinese game developers to work on Western IP - GamesIndustry.biz",
-      "dek": "A company is acting as an intermediary connecting Chinese game developers with Western video game intellectual property projects.",
+      "title": "Call of Duty Veteran Says 'After 21 Years...I Can No Longer Recommend a Career in Game Development' - VGChartz",
+      "dek": "A veteran Call of Duty developer with over two decades in the industry has publicly stated they can no longer recommend game development as a career path.",
       "summary": [
-        "According to GamesIndustry.biz, a company specializes in recruiting and placing Chinese game developers to work on video game projects owned by Western studios and publishers. This service appears to address labor sourcing needs in the gaming industry.",
-        "The report suggests this intermediary model helps bridge talent from China's large developer workforce with Western IP holders seeking development resources. The specific details about the company's operations, client base, or financial scale cannot be verified from this headline and feed description alone.",
-        "This development reflects broader patterns in the gaming industry of international collaboration and outsourcing of development work across regions with different labor markets and cost structures."
+        "A game developer with 21 years of experience in the Call of Duty franchise has expressed concerns significant enough to discourage others from pursuing careers in game development. The statement reflects potential issues within the industry that this veteran has encountered throughout their long tenure.",
+        "The developer's remarks suggest frustrations or challenges in the gaming industry that have accumulated over their two-decade career. This public statement is noteworthy given their extensive experience with one of the gaming industry's most successful and demanding franchises."
       ],
-      "why": "Understanding labor sourcing practices in gaming reveals how the industry operates globally, including talent flows between regions and how Western IP development is distributed internationally.",
-      "evidence": "Evidence quality is limited—this briefing is based solely on a headline and feed description from GamesIndustry.biz. The full article text was not provided, so specific claims about the company, its methods, scale, or impact cannot be independently verified. Reader access to the full article is needed for complete information.",
-      "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ3RZWGh2UkJzQWJPTmxiSjFNbFRlNXdpMzhLRGliTFpSV0p0d2llYUVPZlVETFlZMDM3SW5GQkN5M0QtUU5UdUR2VFNEUVRPMW81LUxjcFZXS2FkZ0tqOENCV0tqQjIwamFQTU9vcmY5V291dTh6djc4WnNQazdYSU40Mk1EVzdRZVY4WXRCY2ZjYk92QzkwempfTHI4ellia0R2X0VR?oc=5",
-      "date": "Tue, 17 Nov 2026 16:24:30",
-      "featured": false
-    },
-    {
-      "id": "30f72923492a8af6",
-      "category": "Politics & World",
-      "tag": "POLITICAL MEDIA",
-      "readTime": 3,
-      "title": "Joe Rogan: A catalyst in the changing landscape of political media - Annenberg Public Policy Center",
-      "dek": "Research from the Annenberg Public Policy Center examines Joe Rogan's influence on political media and discourse.",
-      "summary": [
-        "The Annenberg Public Policy Center has published analysis on Joe Rogan's role in the evolving landscape of political media. The study appears to explore how platforms like Rogan's podcast have shifted patterns of political communication and audience engagement.",
-        "Rogan's show has become one of the most-listened-to podcasts globally, reaching millions of listeners across diverse demographics. The research likely examines how independent media platforms challenge traditional news structures and their broader implications for political discourse.",
-        "The analysis contributes to ongoing academic discussion about media fragmentation, audience trust, and the influence of popular personalities on political attitudes and information consumption."
-      ],
-      "why": "Understanding how alternative media platforms shape political discourse is important for media literacy, journalism, and democratic participation. This research provides institutional perspective on structural changes in how Americans encounter political information.",
-      "evidence": "This briefing is based on headline and publication information only. The full Annenberg Public Policy Center report has not been reviewed. Specific findings, methodologies, and data cannot be verified from this source. Direct access to the complete study would be needed to assess research quality and limitations.",
-      "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVXJQaGVnNThSOFg0d1k3b1pKU3BOcXROMmZjbUczbGl4NXdwRFR6QXN6b3ZPblhhWmc4akxWRUhzMFJsV056bDBnTzdTbjd5TFNVYVZ5c2dLMTdRZ1FCQXZoX2VKUVN3cjVjSjhEaDNrdjVFeXZXN0kyNVYtMWhGbWQ3NjNrdWNoUEs5ZWRCTW9EamZZSWpOdVg2eV80M0FtU2djNXRzUXZmS0MzSk8w?oc=5",
-      "date": "Wed, 18 Nov 2026 12:00:47",
+      "why": "Career discouragement from established industry veterans can influence talent pipeline decisions and may signal underlying workplace, compensation, or industry-wide challenges worth examining.",
+      "evidence": {
+        "quality": "Limited without full article access",
+        "details_verified": "Publication date and source attribution only",
+        "details_unverified": "Specific reasons for the developer's statement, context, company identity, and particular concerns remain unclear from the headline alone",
+        "limitations": "This briefing is based solely on the headline and metadata. The full article content—including specific grievances, industry conditions cited, and the developer's complete perspective—cannot be verified here."
+      },
+      "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZ0JqT3pvVnhGb0cyM01uMEVZekNRY2xMcGxVWTI5bU9Gelk5Y21BQ0pmcmE0SWJ3M0JXWW1GQlNiMGlQWHotTWZab3VaZUhPVE9MYVhaQUZNR3RwWXlsWHBCY3RTOVRqeDgtcDJGREtpc3YtY0NYSWZzaFlNQXZTb0JmdXNDMVJ2clgwU1BMb1dxNU55M2pIMzFuYm9iSlpuamZ4VDMtUHE1bVhvQ09yVG1tZTJ2MUY2eF93N2lJQXpBVkk3ZGlhdzg0WUNiSnF1?oc=5",
+      "date": "Wed, 25 Nov 2026 14:39:53",
       "featured": true
     },
     {
-      "id": "20c90d1ba1f974ee",
-      "category": "Politics & World",
-      "tag": "OPINION / POLITICS & SOCIETY",
+      "id": "423507bafc74dcca",
+      "category": "Gaming",
+      "tag": "GAMING & CLIMATE",
       "readTime": 3,
-      "title": "A Time for Choosing: Politics Cannot Give Us Meaning. Family Does. - Public Discourse",
-      "dek": "An opinion piece argues that political engagement alone cannot fulfill human needs for meaning, suggesting family relationships play a more fundamental role.",
+      "title": "How climate change is making its way into video games - Corporate Knights",
+      "dek": "Video game developers are increasingly incorporating climate change themes and environmental messaging into games as a way to engage players on sustainability issues.",
       "summary": [
-        "This article from Public Discourse presents a philosophical argument about the limits of politics as a source of personal meaning and purpose. The author contends that while political participation matters, it cannot serve as the primary foundation for a meaningful life.",
-        "The piece emphasizes the importance of family relationships as a counterbalance to political involvement, suggesting that domestic and familial connections provide deeper sources of meaning than political action alone can offer.",
-        "The article appears designed to encourage readers to reconsider priorities during a politically active period, proposing that investment in family life represents a more stable and fulfilling focus than politics-centered identity."
+        "According to Corporate Knights, climate change is becoming a more prominent subject in video games, with developers using the medium to explore environmental themes and raise awareness about climate issues. This trend reflects broader efforts by the gaming industry to address contemporary social and environmental concerns through interactive storytelling.",
+        "Games are using climate narratives in various ways, from post-apocalyptic settings affected by environmental collapse to games that directly challenge players to solve sustainability problems. This integration allows developers to reach millions of players globally with messages about climate action and environmental responsibility.",
+        "The trend highlights gaming's role as a cultural medium capable of shaping public understanding of complex issues like climate change, particularly among younger audiences who engage extensively with video games."
       ],
-      "why": "This touches on broader cultural questions about how people find meaning and organize their priorities, particularly relevant during election cycles when political engagement intensifies.",
-      "evidence": "This is an opinion piece rather than a research-based article. No specific studies, statistics, or empirical evidence are referenced in the available description. Claims about the relationship between politics, family, and meaning cannot be verified from the headline and feed information alone. The full article text would be necessary to assess what evidence, if any, supports the central argument.",
-      "source": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xbk9nTFN3Z1dYUlUxU1ZVLUI5YUotTTF3cU5NVEMyQ1lrQTJSZDY5TEVETVJsaUlySEJJTmNhcXhoUDBadGRPWXVwSEVwQjFBT3haaERWYXBpWXgxV19V?oc=5",
-      "date": "Tue, 24 Nov 2026 01:00:59",
+      "why": "This matters because video games reach billions of players worldwide and can influence attitudes toward climate action. Using an entertainment medium to communicate environmental concepts may help normalize climate discussions and potentially inspire behavioral changes in audiences.",
+      "evidence": "This briefing is based on a headline and feed description only. The full article content could not be accessed, limiting verification of specific games mentioned, developer statements, or research cited. Claims should be verified against the original Corporate Knights article.",
+      "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUklITFh4ajRfZkxiMGNDYkRCTDd4SHNwU2owZWtuaEg1TGVBOVI1cERRNE5PbVY3R2ZROUx4ZktvZ2ZxNjdyNHJGWXNqeDJFV1RfTl8yaVYtVm1XNGF0djdQV29aQWpIaDBWaVNfN3FkMlgzZWlCajVxdnJCdFlQU1JBVVBNbnJKNmphd3pRdlBwM3ZKNzdRamRvSWRwV3NvRkMtWEIwR3dJQ25oWGZNSg?oc=5",
+      "date": "Mon, 30 Nov 2026 16:52:58",
       "featured": false
     },
     {
-      "id": "033012ccc061ca94",
-      "category": "Politics & World",
-      "tag": "ELECTION ANALYSIS",
+      "id": "d0d05cc2f628307b",
+      "category": "Gaming",
+      "tag": "GAMING INDUSTRY DIVERSITY",
       "readTime": 3,
-      "title": "Lessons From the Blue Wave of Democratic Victories | Newswise - Newswise",
-      "dek": "Analysis of Democratic electoral gains and their implications for understanding voting patterns and political strategy.",
+      "title": "Why The GTA 6 Team Photo Became A Flashpoint For The Gaming Industry's Diversity Problem - Yahoo Lifestyle Canada",
+      "dek": "A team photo from Rockstar Games' Grand Theft Auto 6 development sparked industry-wide conversation about representation and diversity in video game studios.",
       "summary": [
-        "A Newswise article examines lessons from significant Democratic victories in recent elections, focusing on factors that contributed to electoral success and broader political trends.",
-        "The piece appears to analyze voting patterns, regional performance, and strategic elements that shaped Democratic gains, though specific findings cannot be verified from the headline and metadata alone.",
-        "The analysis aims to provide context for understanding electoral outcomes and their potential implications for future political campaigns and policy direction."
+        "A photograph of the GTA 6 development team circulated in November 2026, drawing attention to the composition of the studio workforce. The image prompted discussions across gaming communities and industry observers about representation in one of the world's most successful game franchises.",
+        "The incident highlighted ongoing concerns about diversity in the gaming industry, where studies have documented underrepresentation of women, people of color, and other marginalized groups in development roles. The GTA 6 team photo became a focal point for examining these broader industry patterns, though specific details about the team's demographics cannot be verified from this briefing alone."
       ],
-      "why": "Understanding electoral patterns and what drives voter behavior is important for democratic participation, political accountability, and informed public discourse about governance priorities.",
-      "evidence": "Limitation: Full article text unavailable. Assessment based only on headline, publication source (Newswise), and metadata. Newswise is a credible science and research news aggregator. Actual claims, data, and analysis within the article cannot be verified without access to the full text.",
-      "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMmp4Y2hORWg1ZFM0Nml0VVF5SGFkVXJNSkE0S1JYNVk0QUZlbkllNUtZU2t1SnhVQkdleWxyUDhsSExPNzZJeXN2RHRVTVhEelIwck9hR1NzM3hJeHBEdVVsWF9tMFNVc0pHeENQMFNVWEIzV2pSc21HdzQwdE1DdllDQjNJa1V4djMxWdIBjAFBVV95cUxOMmp4Y2hORWg1ZFM0Nml0VVF5SGFkVXJNSkE0S1JYNVk0QUZlbkllNUtZU2t1SnhVQkdleWxyUDhsSExPNzZJeXN2RHRVTVhEelIwck9hR1NzM3hJeHBEdVVsWF9tMFNVc0pHeENQMFNVWEIzV2pSc21HdzQwdE1DdllDQjNJa1V4djMxWQ?oc=5",
-      "date": "Wed, 18 Nov 2026 23:50:00",
+      "why": "The gaming industry faces documented workforce diversity challenges that affect workplace culture, game design decisions, and player representation. Major studios' hiring and team composition practices influence industry norms and signal organizational priorities regarding inclusion.",
+      "evidence": {
+        "quality": "Limited - headline and category information only; full article content not accessed",
+        "limitations": "Cannot verify specific claims about the photo's contents, Rockstar's response, comparative industry data, or specific incidents referenced. Original source link may require subscription or registration."
+      },
+      "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wTmtVLW41YW5KcktXNERYT0VvVUxGQ3c2bzRMX3RFT0pEZS0xOHNYVm0wUUdveXpadnNETEFJVXZaRHBfVWZnMUYtaEF2dHRLaXlfaDFlUTRnSmRiYXlreHRnUkRyajBUS0VtcVJVbw?oc=5",
+      "date": "Thu, 26 Nov 2026 16:02:36",
       "featured": false
     },
     {
-      "id": "b77c033f7c96bbff",
+      "id": "ad60f239a7fc660f",
       "category": "Politics & World",
-      "tag": "PUBLIC HEALTH POLICY",
+      "tag": "POLITICS & SOCIETY",
       "readTime": 3,
-      "title": "How the Newly Elected Congress Can Save Public Health - The Equation - Union of Concerned Scientists",
-      "dek": "The Union of Concerned Scientists outlines policy actions Congress can take to strengthen public health infrastructure and preparedness.",
+      "title": "Despite political divide, Americans often 'speak in one voice' - PBS",
+      "dek": "A PBS report examines areas where Americans find common ground despite deep political polarization.",
       "summary": [
-        "According to the Union of Concerned Scientists, the newly elected Congress has an opportunity to implement legislative measures aimed at improving public health systems. The article frames this as a timely policy discussion following recent congressional elections.",
-        "The piece appears to focus on evidence-based recommendations for congressional action related to public health, though specific policy proposals are not detailed in this briefing summary."
+        "According to PBS, despite significant political divisions in the United States, Americans often align on certain values and issues, suggesting potential for unity across party lines.",
+        "The report indicates that common ground exists among Americans, though the specific issues and contexts are not detailed in this news brief.",
+        "This finding contrasts with frequent media coverage emphasizing partisan conflict and suggests opportunities for shared understanding between different political groups."
       ],
-      "why": "Public health policy at the federal level directly affects disease prevention, emergency preparedness, and health infrastructure. Congressional action can authorize funding, establish standards, and shape public health priorities.",
-      "evidence": "This briefing is based on the article headline and metadata only. The full article text was not accessed, so specific claims, data, or policy recommendations cannot be verified. Readers should consult the original source for complete evidence quality assessment and cited research.",
-      "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTjhibFhPcWxVNXQxYXRZeGNvUTQ3ekdIbDZUZ2lnUkZGa1N5QXR2YVUwb3RYdDU1akZfamVLRmFNRnBBcUp0SjE1dzdzSWR0ck1jbmNHeGtqTnFuQUN0Ykxob0daVlBfUldxZ0xjQmpyN2FvVmhEZkx2QWtRaTU4eVJ4MjdKQW1yQzJWM0lBNGhyUQ?oc=5",
-      "date": "Thu, 19 Nov 2026 16:08:53",
+      "why": "Understanding where Americans agree, despite polarization, is relevant to discussions about national cohesion, democratic governance, and the possibility of bipartisan cooperation on key issues.",
+      "evidence": "This briefing is based on a news headline and description only. The full PBS report and its supporting research, methodology, and data cannot be verified from the source provided. Claims should be verified against the complete article and original PBS research before citing specific findings.",
+      "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX0pYcjZISm1lYm1wLXp5Q2hQSmJaR2cxNzhENWlxVTREOTZiTzg1N1ZxQnZuc2xYOV9IZ08tLXRUWDNuck5McDdzZE1LdF9HZ3JUdWpyaElaS3pHTWxrUWd3SURxNkxMUVBrT0ZMR0ZNeVUtNHNMTnNWT3dGOWExRkZUMDJWNXRHeThJSkpBRWFQc0FrdXRHNg?oc=5",
+      "date": "Thu, 26 Nov 2026 23:45:13",
+      "featured": true
+    },
+    {
+      "id": "adcc00515dd3d694",
+      "category": "Politics & World",
+      "tag": "GOVERNANCE",
+      "readTime": 3,
+      "title": "“The Perfect Congress?” Take Two - R Street Institute",
+      "dek": "The R Street Institute examines governance structures and congressional effectiveness in a follow-up analysis.",
+      "summary": [
+        "The R Street Institute has published a second installment of research examining congressional performance and institutional design, building on previous work exploring what might constitute more effective legislative governance.",
+        "The analysis appears to focus on structural and procedural aspects of how Congress operates, though specific findings cannot be verified from the headline and feed description alone.",
+        "This work is part of ongoing policy research by the R Street Institute, a think tank that studies governance and policy reform issues."
+      ],
+      "why": "Understanding congressional effectiveness and institutional reform proposals is relevant to public discourse about how the legislative branch functions and potential improvements to governance processes.",
+      "evidence": {
+        "quality": "Limited",
+        "details": "Only the headline and feed description are available. The full article text could not be reviewed. Specific claims, data, or recommendations cannot be verified without access to the complete publication."
+      },
+      "source": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5paWRnaDdmT0ZLNzBQRFEwV2ZrSHE2RzQyRFBKdUNJVE43Q1gzV3RtRXlWTUQxVlNqM2M5SEQ3Z2lLV05BRkRHbENyUk5kRXVWVm1OeHIyVExTT2x5T2JTWkppb2o?oc=5",
+      "date": "Tue, 24 Nov 2026 11:27:51",
       "featured": false
     },
     {
-      "id": "57c071791fc19cfc",
+      "id": "aec2e459a5940839",
       "category": "Politics & World",
-      "tag": "POLITICAL ANALYSIS",
+      "tag": "FOREIGN POLICY",
       "readTime": 3,
-      "title": "Dentons Capitol Insights – Sounding the Drumbeat in Washington – November 2026 - Dentons",
-      "dek": "Dentons law firm provides political and policy analysis on Washington developments in November 2026.",
+      "title": "The Oligarchy Problem in American Foreign Policy - The American Prospect",
+      "dek": "An analysis examining how wealthy interests shape U.S. foreign policy decisions and outcomes.",
       "summary": [
-        "This briefing from Dentons, a major international law firm, offers insights into political and regulatory activity in Washington during November 2026. The specific details of the briefing cannot be verified from the headline and metadata alone.",
-        "Capitol Insights is Dentons' periodic analysis of political developments that may affect business, policy, and legal matters. The November 2026 edition focuses on current drumbeats—key issues and trends—shaping Washington discourse.",
-        "As a firm briefing, this content is intended for clients and stakeholders interested in political and regulatory trends rather than breaking news."
+        "The American Prospect publishes commentary on how oligarchic or elite influence may affect American foreign policy direction and implementation. The piece appears to explore the relationship between concentrated wealth and power in shaping international relations strategy.",
+        "The article is categorized as political analysis rather than breaking news, suggesting it presents editorial perspective on structural issues in how foreign policy is developed and executed in the United States.",
+        "This type of analysis typically examines documented patterns in policy-making, funding sources for political actors, and revolving door dynamics between government and private sectors."
       ],
-      "why": "Professional political analysis helps organizations understand policy developments and potential regulatory or legislative impacts on their operations and strategy.",
-      "evidence": "Evidence quality cannot be assessed. The full article content is not available; only the headline, publication date, and source are provided. Verification of specific claims, data, or recommendations requires access to the complete briefing.",
-      "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPckpxeV9PM0FHZ0hhMEdTN1JFZXk2UWtHME81ci13dERFUXk5V0tzT3U3c1h5S0ZXWWc1NGhfWDNJT0EwV0pVdUozWUZocU5tU1BwX096QW9RWnBDMXRlVmNQcGFjcUJkYWVyenFZd3ZxMkFYNzVLOEZoMHM5dFVJN2ZvRmNtcTE1dl9LdzhkTFVpR2NKcGc0X0tNbkZWYlpqckwzYVJsUDNCRmo3c2o0MmN5d2JSaEJQUkhsZl9qcHRRVEJzQjN1Z0p1eWUwX3JPMEhENWdR?oc=5",
-      "date": "Fri, 20 Nov 2026 17:23:18",
+      "why": "Understanding claimed influences on foreign policy is relevant to public discourse about democratic accountability, institutional transparency, and how decisions affecting international relations are made.",
+      "evidence": {
+        "quality": "Limited - full article text not available for review. Assessment based only on headline, publication source, and feed description.",
+        "limitations": "Cannot verify specific claims, evidence quality, data sources, or arguments presented in the full article. The American Prospect is an opinion publication; this appears to be analytical commentary rather than investigative reporting. Reader should consult original source for specific substantiation."
+      },
+      "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdkx4TVFWdjBlWWs5TWNvNS1KREs5UjVLaFAwR0JRdjVjazRSTHN3Y0lSUTFiVEdqbUpSS2pjRUdOeElGQzNxbnh2LW1oZll4Q2NZLWxOc1hRZnc2bjNkZEJHazJJZXp0eGNnREE5T1Y4U2R1SVY1MUNDdXRZSTg5S1ZaQmwzbUJMS3Y0d01CZw?oc=5",
+      "date": "Mon, 30 Nov 2026 10:30:00",
+      "featured": false
+    },
+    {
+      "id": "3d5dfc78cc9fe3d1",
+      "category": "Politics & World",
+      "tag": "ELECTORAL ANALYSIS",
+      "readTime": 3,
+      "title": "Beyond the Blue Tsunami: What Happened and What Will It Mean? - Baker Institute",
+      "dek": "The Baker Institute analyzes the causes and implications of a significant electoral shift referred to as the 'Blue Tsunami.'",
+      "summary": [
+        "This briefing from the Baker Institute examines a major electoral event described as a 'Blue Tsunami,' analyzing what occurred and its potential consequences. The specific details of the event and analysis are not accessible from the headline and publication metadata alone.",
+        "The piece appears to offer analysis from the Baker Institute, a research organization at Rice University, regarding political outcomes and their meaning for policy and governance going forward."
+      ],
+      "why": "Understanding major electoral shifts and their underlying causes is important for comprehending changes in political direction, policy priorities, and governance at local, state, or national levels.",
+      "evidence": "This briefing is limited to headline and metadata only. The full article content is not available for review. Readers should consult the original Baker Institute publication for specific evidence, data, and analysis supporting any claims about causes and implications.",
+      "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORzJUTXdzQ1Z0U2NaMU14UFVOUmhBWW9JNWNSV0ZJQ1lqYWRpcWdUQmYzZ0c2NEo5ZUxTNnVoblduNHU2SlBBaGZZQm9OT1BDd3R2RlB2WXNsN3FjRFdtc19FazVVUnhnUXlyc0UxdFNBU2pTc1ZPTHMyOXBuYmdCck92azJOQTVxQ0ZTdzFIWjJ4MEVwNVpV?oc=5",
+      "date": "Mon, 30 Nov 2026 22:25:46",
+      "featured": false
+    },
+    {
+      "id": "699a5d4e5ef9553f",
+      "category": "Politics & World",
+      "tag": "GLOBAL SECURITY",
+      "readTime": 3,
+      "title": "The future of global security: New threats, new rules - Harvard Kennedy School",
+      "dek": "Harvard Kennedy School examines how emerging global security challenges are reshaping international rules and frameworks.",
+      "summary": [
+        "A Harvard Kennedy School analysis addresses evolving security threats in the modern geopolitical landscape and the need for updated international frameworks to address them. The briefing appears to focus on how traditional security paradigms may require revision to handle contemporary challenges.",
+        "The piece considers various new threats facing global security, though specific details cannot be verified from the headline and feed information alone. The emphasis on 'new rules' suggests discussion of potential policy changes or reformed international agreements."
+      ],
+      "why": "Understanding shifting security threats and policy responses is important for policymakers, international relations professionals, and informed citizens tracking global stability and diplomatic developments.",
+      "evidence": {
+        "quality": "Limited",
+        "details": "Only headline and publication metadata are available. Full article content could not be accessed to verify specific claims, statistics, or policy proposals discussed. Assessment based solely on Harvard Kennedy School as source institution, which carries institutional credibility."
+      },
+      "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcHF2cmIwZW96QjRBQU5RYnBpY09mVlZiVXlNalotMXhjYUhfNHl0OUlMemI2Q2JSVDVzY1NoNm1sVTEtYkhaRm50RU0tVzJVVl9Wc1ZOSGdDUWRzbkVDREY4MGlXOHZ3TnRTbG5VZ2RJNXpoN3hJeXBDQWQ4dElQanZhMEZSdmRNQ0pyU042SVVaVDNk?oc=5",
+      "date": "Tue, 01 Dec 2026 05:00:18",
       "featured": false
     }
   ]
